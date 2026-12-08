@@ -55,9 +55,9 @@ These are the Commission's preliminary views. Its announcement states that Temu 
 - **Source:** https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act
 - **Status:** Action plan accepted; implementation and effectiveness require separate verification.
 
-The Commission said it had accepted Temu's action plan to address the risk-assessment breach underlying the May 2026 decision. The announced plan included a platform-specific risk analysis, metrics to assess mitigation effectiveness, analysis of content-moderation limitations, and consideration of whether recommender systems could amplify illegal goods. The Commission stated that Temu had four months to conduct an interim risk assessment covering a six-month period ending 30 November 2026.
+The Commission said it had accepted Temu's action plan to address the risk-assessment breach underlying the May 2026 decision. The announced plan included a platform-specific risk analysis, metrics to assess mitigation effectiveness, analysis of content-moderation limitations, and consideration of whether recommender systems could amplify illegal goods. The Commission said Temu had four months to implement the action plan. It also required an interim risk assessment covering a six-month period ending 30 November 2026. The Commission said the measures would be subject to an external and independent audit, with the audit report to be submitted within four months after implementation. As at 8 December 2026, the four-month implementation period had not yet elapsed; the end of the six-month assessment period does not itself establish that implementation or the audit was complete.
 
-Acceptance of an action plan is not proof that the measures were fully implemented, independently validated, or effective. Obtain the plan itself and later implementation/audit records before making those claims.
+Acceptance of an action plan is not proof that the measures were fully implemented, independently validated, or effective. The interim assessment period ending 30 November 2026 is distinct from the four-month implementation period and the later audit-report deadline. Obtain the plan itself and later implementation/audit records before making those claims.
 
 **Accurate formulation:** “The Commission accepted an action plan from Temu in October 2026 to address the risk-assessment breach; the plan's implementation and effectiveness are separate questions.”
 
@@ -133,3 +133,10 @@ This mapping identifies the department's source records; it is not a substitute 
 ### Regulatory register update — 3 December 2026
 
 The European Commission's supervision register states that it was updated on 3 December 2026. Its Temu chronology lists the 17 November 2026 preliminary findings as the latest Temu-specific enforcement entry displayed. This is a dated snapshot of the public register, not confirmation that no later confidential or unpublished regulatory exchange occurred. The register should be checked again immediately before publication.
+
+
+### Regulatory capture clarification — 8 December 2026
+
+The European Commission's supervision register was checked in its 3 December 2026 version. It identifies Temu as a VLOP, names Whaleco Technology Limited as the EU main-establishment entity, and lists the May 2026 fine, October 2026 action-plan acceptance and 17 November 2026 preliminary findings in its chronology. The Commission's linked full May 2026 decision PDF was identified from the register but could not be retrieved through the capture session; the press release and register are not substitutes for review of the operative decision. The 17 November 2026 findings remain preliminary in the public announcement reviewed.
+
+The action-plan timing is corrected here: the Commission's 26 October announcement gave Temu four months to implement the action plan; it described an interim risk assessment covering a six-month period ending 30 November 2026; and it described an independent audit report due within four months after implementation. On 8 December 2026, the four-month implementation period was still running. No inference about completion or non-completion is made.
