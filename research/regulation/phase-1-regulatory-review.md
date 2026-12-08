@@ -145,6 +145,8 @@ The action-plan timing is corrected here: the Commission's 26 October announceme
 ### Post-decision compliance and litigation status — 8 December 2026
 
 A separate follow-up record has been added at `research/regulation/post-decision-compliance-status-2026-12-08.md
+- Public-record audit of action-plan milestones, Commission register and court-status search (8 Dec 2026): `research/regulation/public-status-audit-2026-12-08.md`.
+
 - Detailed side-by-side litigation comparison: `research/regulation/t535-t536-litigation-comparison-2026-12-08.md` (T-536 detailed grounds provisional pending official English-text verification).
 `. It reviews the operative Articles 1–6 of Commission Decision C(2026) 3646 final, the Commission's 26 October 2026 action-plan acceptance, the separate 17 November 2026 preliminary Article 35 findings, and the subsequent court challenges.
 
