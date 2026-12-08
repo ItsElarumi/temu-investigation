@@ -142,3 +142,11 @@ Use a case-study sequence with the official recall notice displayed on screen, t
 - Department for Business and Trade, Major updates to product safety laws, 31 March 2026: https://www.gov.uk/government/news/major-updates-to-product-safety-laws-to-ensure-theyre-fit-for-the-modern-age
 - Find a Tender, OPSS online marketplaces product-search software market-engagement notice, 11 July 2025: https://www.find-tender.service.gov.uk/Notice/039328-2025
 - European Commission, Supervision of designated VLOPs and VLOSEs under the DSA: https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses
+
+## Evidence-register cross-reference
+
+**Central register records:** TEMU-UKPS-001 through TEMU-UKPS-006.
+
+The report's internal short labels UKPS-001 to UKPS-006 correspond to the full register IDs listed here.
+
+This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
