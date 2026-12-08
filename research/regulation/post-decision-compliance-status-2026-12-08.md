@@ -66,7 +66,7 @@ The notice sets out seven pleas in law. Among the arguments attributed to PDD Ho
 
 The Publications Office of the European Union's official publication record identifies a separate action, **T-536/26, Whaleco Technology v Commission**, brought on **12 August 2026** and published on **3 November 2026**. It gives CELEX **62026TN0536**, ELI **C/2026/5510/oj**, and Official Journal identifier **C_202605510**.
 
-The detailed notice text was not retrievable from the EUR-Lex English endpoint during this review because the endpoint returned an automated-access verification page. A third-party legal database reproduces a Polish-language rendering of the notice. That rendering supplies the following account, but the English-language original must be checked against the official notice before quotation or final publication:
+The Publications Office record identifies the notice as an English-language publication (CELEX 62026TN0536; ELI C/2026/5510/oj). The linked EUR-Lex endpoint returned an automated-access verification page in this review. A third-party legal database reproduces a Polish-language rendering of the Official Journal notice. The following is a careful working translation of that reproduction, not a transcription of the English original; verify every detail against the official English-format document before quotation or final publication:
 
 **Relief reported in the reproduced notice:** Whaleco asks the Court to annul the Commission decision; alternatively, to annul in full or in part the fines imposed on it under Article 2; and to order the Commission to pay costs.
 
@@ -74,14 +74,14 @@ The detailed notice text was not retrievable from the EUR-Lex English endpoint d
 1. Alleged infringement of Whaleco's rights of defence, right to a fair hearing and good administration, including alleged disproportionate restrictions on access to the file, reliance on an incomplete or unreliable case file, and alleged failure to examine third-party evidence objectively and diligently.
 2. Alleged unlawful attribution of liability to PDD Holdings under Article 34(1) and (2) DSA despite PDD not being the addressee of an Article 33(4) designation decision.
 3. Alleged breach of personal liability, legality, legal certainty and presumption of innocence through use of the “single economic unit” concept to expand the meaning of “provider” under the DSA.
-4. Alleged misinterpretation and misapplication of Article 34 DSA, including the claim that the Commission imposed a retrospective methodology, converted a diligence obligation into an outcome-based requirement, and effectively imposed a general monitoring obligation contrary to Articles 6 and 8 DSA.
+4. Alleged misinterpretation and misapplication of Article 34 DSA, including the claim that the Commission imposed a retrospective methodology, converted a diligence obligation into an outcome-based requirement, and effectively imposed a general monitoring obligation contrary to Articles 6 and 8 DSA. The Polish reproduction also contains a further phrase about ex post requirements that is awkward in translation (“uninformative”/“unreliable”); do not silently replace it with the different “neither clear nor foreseeable” wording found in PDD's separate notice.
 5. Alleged failure by the Commission to meet the required burden of proof, including alleged reversal of that burden and reliance on anecdotal, uncorroborated and methodologically/statistically flawed third-party sources.
-6. Alleged factual and assessment errors in the finding of an Article 34 breach, including Whaleco's claim that its 2024 risk assessment used a platform-specific methodology and reliable data.
-7. Alleged unlawfulness and manifest disproportionality of the €200 million fine, including arguments about the novelty of the DSA regime, the seriousness assessment, cooperation, deterrence and the calculation of the statutory maximum.
+6. Alleged factual and assessment errors in the finding of an Article 34 breach, including Whaleco's claim that its 2024 risk assessment used a platform-specific methodology, calculated risks using platform-specific and external data, and assessed the Article 34(2) influencing factors. The reproduced Whaleco plea does not include the separate reference to the 2025 Interim Risk Assessment Report found in PDD's published notice; do not import that detail into Whaleco's plea.
+7. Alleged unlawfulness and manifest disproportionality of the €200 million fine, including arguments about the novelty of the DSA regime, the seriousness assessment, cooperation, deterrence and the calculation of the statutory maximum by reference to PDD rather than Whaleco.
 
 **Comparison with T-535/26:** the two published actions each list seven pleas and raise overlapping themes: attribution of liability to PDD, the “single economic unit” concept, Article 34 risk-assessment methodology, evidence/burden of proof, and the fine. The ordering and framing are not identical in the reproduced T-536/26 text: Whaleco's notice begins with procedural-rights arguments, while PDD's notice begins with the challenge to attributing DSA liability to PDD. The reproduced T-536/26 notice also frames its alternative relief around the fines imposed on Whaleco. Do not describe the pleadings as identical.
 
-**Source-quality qualification:** the T-536/26 publication metadata is verified against the Publications Office record, but the detailed pleas above are presently transcribed from a third-party reproduction/translation, not independently checked against the English official notice. Treat the detail as **PROVISIONAL — VERIFY AGAINST OFFICIAL ENGLISH NOTICE**. Do not quote the Polish rendering as if it were the English filing. The official EUR-Lex English record and Publications Office publication page should remain the controlling sources.
+**Source-quality qualification:** the case number, parties, filing/publication dates, CELEX, ELI, Official Journal number and English language of proceedings are confirmed by the Publications Office metadata. The detailed grounds above are a working translation of the third-party Polish-language reproduction of the Official Journal notice. The official English-format record exists in the Publications Office catalogue, but its linked EUR-Lex text endpoint was blocked by automated-access verification during this capture. Treat detailed wording as **PROVISIONAL — TRANSLATION CHECK REQUIRED**. Do not quote the Polish reproduction as though it were the English filing.
 
 **Editorial treatment:** all seven points are Whaleco's pleaded allegations, not findings by the General Court. The Court has not thereby accepted them. Do not copy PDD's pleas into Whaleco's account or imply that the litigation has changed, annulled or suspended the Commission decision.
 
@@ -89,13 +89,13 @@ The detailed notice text was not retrievable from the EUR-Lex English endpoint d
 
 **Verified:** both actions were brought on 12 August 2026 and notices were published on 3 November 2026.
 
-**Not established by this research note:** whether either action has since been amended, joined, stayed, dismissed, withdrawn, or decided; whether interim measures were sought or granted; or whether any appeal or other procedural application has been filed. Recheck the official case records immediately before publication.
+**Public-record check as at 8 December 2026:** the Commission's DSA supervision page, updated 3 December 2026, lists Temu's Commission enforcement chronology through the 17 November preliminary findings but does not report the status of the General Court cases. Searches located the published notices for T-535/26 and T-536/26 but did not locate a later public procedural order or judgment. This is a limited public-search result, not proof that no later filing, order, interim-measure application, joinder, stay, withdrawal or judgment exists. The live CURIA docket must be checked directly immediately before publication.
 
 The fact that an action has been brought does not itself annul the Commission decision. Do not state that the fine has been cancelled or suspended. Equally, do not infer payment or non-payment from the filing notices.
 
 ## 3. Commission action-plan acceptance — 26 October 2026
 
-The Commission announced that it had accepted Temu's action plan to remedy the Article 34 risk-assessment infringement.
+The Commission announced on 26 October 2026 that it had accepted Temu's action plan to remedy the Article 34 risk-assessment infringement. The public Commission supervision register, updated 3 December 2026, still lists the 17 November Article 35 preliminary findings as the latest Temu enforcement entry; it does not report whether Temu has submitted the interim assessment or completed implementation.
 
 The Commission described five corrective measures:
 1. Conduct a risk assessment tailored to Temu's own service, using reliable and up-to-date information.
@@ -108,7 +108,7 @@ The Commission said the Board for Digital Services considered the proposed chang
 
 ### Deadline wording discrepancy
 
-Two Commission publications dated 26 October 2026 describe the four-month period differently:
+Two Commission publications dated 26 October 2026 describe the four-month period differently. Read carefully: **30 November 2026 is expressly described as the end of the six-month period covered by the interim assessment; neither page unambiguously states that 30 November is the date by which the assessment had to be submitted.**
 
 - The press release, **“Commission accepts Temu's action plan to remedy the breach of the Digital Services Act,”** says Temu has four months **to conduct an interim risk assessment** covering a six-month period ending 30 November 2026.
 - The accompanying news article, **“Commission accepts Temu's corrective measures to terminate breach of the Digital Services Act,”** says Temu has four months **to implement its action plan**, and separately says it must conduct an interim risk assessment covering the six-month period until 30 November 2026.
