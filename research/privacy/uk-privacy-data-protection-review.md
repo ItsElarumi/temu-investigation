@@ -107,3 +107,22 @@ This is general regulatory guidance. It is not a finding that Temu has breached 
 ---
 
 **Status:** Initial review completed; technical verification, historical policy comparison, regulator-register checks and right of reply remain outstanding.
+
+## 9. Additional regulator-register checks (8 December 2026)
+
+### ICO data-protection fee register
+
+The ICO's public register entry identifies Whaleco Technology Limited as a data controller, gives registration reference **ZB683444**, lists Temu as an other name, and records registration from 25 April 2024 to 24 April 2027.
+
+This is a registration/fee-register entry. It must not be described as an ICO audit, approval, certification, or confirmation of UK GDPR compliance. Registration does not settle whether particular processing operations meet the law.
+
+### Irish Data Protection Commission public decisions index
+
+The DPC publishes a public index of decisions. A search of the index during this desk review did not identify a Temu- or Whaleco-specific published decision in the results reviewed. This is a limited search result, not proof that no complaint, preliminary assessment, confidential inquiry, or other regulatory contact exists. The index is not a public register of every complaint or live investigation.
+
+The DPC's published complaints guidance explains that individuals can raise concerns, that complainants are generally expected to contact the organisation first, and that matters may be handled through complaint resolution or, in appropriate cases, a statutory inquiry and formal corrective action. This describes the DPC's general powers and procedures; it does not indicate that the DPC has exercised those powers against Temu.
+
+### Research conclusion
+
+The regulator-register check adds one verifiable administrative fact: Whaleco Technology Limited appears on the ICO fee register under Temu's name. It does not add a Temu-specific privacy enforcement finding. Any future claim about an investigation or breach must be supported by a named regulator document and its procedural status.
+
