@@ -42,4 +42,31 @@ For each source, in order:
 
 ## Completion rule
 
-Do not mark a source `ARCHIVED_VERIFIED` until its file exists in the repository (or a documented lawful preservation alternative is recorded), its SHA-256 has been independently recomputed from the stored bytes, and its origin/version and claim-level references have been checked.
+Do not mark a source `ARCHIVED_VERIFIED` until its file exists in the designated project archive (which may be a controlled local archive rather than the public Git repository), or a documented lawful preservation alternative is recorded. Its SHA-256 must be independently recomputed from the stored bytes, and its origin/version and claim-level references must be checked.
+
+The public Git repository may contain the archive manifest, source metadata and hashes without containing the archived binary files. Where files are held locally only, record their exact paths and maintain appropriate backups. A local archive status does not imply that the files are publicly downloadable.
+
+For repeat-download verification, record whether the comparison copy came from the same publisher endpoint or an independent publisher. A byte-for-byte match from the same endpoint confirms that the saved bytes match the endpoint's response at comparison time; it is not independent corroboration of the source's contents.
+
+## Locally verified litigation notices
+
+**Local archive update:** 8 December 2026
+
+Two official English-language Official Journal notices concerning challenges to Commission Decision C(2026) 3646 final have been captured and verified in the local working archive:
+
+| Evidence ID | Case | Official Journal | Local PDF |
+|---|---|---|---|
+| `TEMU-REG-006` | T-535/26 — PDD Holdings v Commission | C/2026/5509 | `official-notices-2026-12-08/t535-26-pdd-official-english.pdf` |
+| `TEMU-REG-007` | T-536/26 — Whaleco Technology v Commission | C/2026/5510 | `official-notices-2026-12-08/t536-26-whaleco-official-english.pdf` |
+
+The PDFs and their retrieval logs are stored under:
+
+`evidence/source-archive/official-notices-2026-12-08/`
+
+Each PDF has a corresponding retrieval log recording the official publication identity, capture checks, local SHA-256 and verification limitations. The SHA-256 values and local paths are recorded in the source archive manifest.
+
+**Interpretation limitation:** These are notices of actions, not judgments. Their pleas summarise applicant allegations and requested relief; they are not findings by the General Court. The two applicants' wording and pleaded grounds must be kept distinct.
+
+**Repository boundary:** These PDFs and retrieval logs are local archive material. Their `ARCHIVED_VERIFIED` status records local preservation and source checks; it does not mean they are included in the public Git repository or publicly downloadable from it. The manifest and this README may describe local-only files without publishing those files.
+
+The public repository's archive metadata must not imply that a local-only binary is present in the repository. Before any future staging or commit, inspect the exact paths and confirm that no local archive PDFs or retrieval logs are included unintentionally.
