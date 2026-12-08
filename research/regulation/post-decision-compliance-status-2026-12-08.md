@@ -64,13 +64,26 @@ The notice sets out seven pleas in law. Among the arguments attributed to PDD Ho
 
 ### T-536/26 — Whaleco Technology v Commission
 
-The Publications Office of the European Union's official publication record identifies a separate action, **T-536/26, Whaleco Technology v Commission**, brought on **12 August 2026** and published on **3 November 2026**. The record identifies the General Court as corporate author and gives CELEX **62026TN0536**, ELI **C/2026/5510/oj**, and Official Journal identifier **C_202605510**.
+The Publications Office of the European Union's official publication record identifies a separate action, **T-536/26, Whaleco Technology v Commission**, brought on **12 August 2026** and published on **3 November 2026**. It gives CELEX **62026TN0536**, ELI **C/2026/5510/oj**, and Official Journal identifier **C_202605510**.
 
-The official publication record verifies the existence, parties, case number and publication date of the separate challenge. However, the full notice text was not retrievable in this research capture: the EUR-Lex endpoint presented an automated-access verification page, and a separate content retrieval attempt was blocked. The official Publications Office record exposed publication metadata but not the detailed pleas in law.
+The detailed notice text was not retrievable from the EUR-Lex English endpoint during this review because the endpoint returned an automated-access verification page. A third-party legal database reproduces a Polish-language rendering of the notice. That rendering supplies the following account, but the English-language original must be checked against the official notice before quotation or final publication:
 
-A specialist legal-news report summarises the two challenges together, saying both contested the attribution of liability to PDD, the Commission's interpretation of the risk-assessment obligations and the amount of the fine. That is a combined secondary summary, not a substitute for the individual T-536/26 notice. It must not be used to attribute each detailed plea to Whaleco without checking the primary notice.
+**Relief reported in the reproduced notice:** Whaleco asks the Court to annul the Commission decision; alternatively, to annul in full or in part the fines imposed on it under Article 2; and to order the Commission to pay costs.
 
-**Editorial conclusion:** the existence of Whaleco's separate challenge is verified. Its exact requested relief and individual pleas remain **NOT INDEPENDENTLY TRANSCRIBED / VERIFIED IN THIS REVIEW**. Do not copy the seven pleas from T-535/26 into the T-536/26 account or assume that the pleadings are identical. Preserve the official publication record and obtain the full T-536/26 notice text for a later claim-by-claim comparison.
+**Seven pleas reported in the reproduced notice:**
+1. Alleged infringement of Whaleco's rights of defence, right to a fair hearing and good administration, including alleged disproportionate restrictions on access to the file, reliance on an incomplete or unreliable case file, and alleged failure to examine third-party evidence objectively and diligently.
+2. Alleged unlawful attribution of liability to PDD Holdings under Article 34(1) and (2) DSA despite PDD not being the addressee of an Article 33(4) designation decision.
+3. Alleged breach of personal liability, legality, legal certainty and presumption of innocence through use of the “single economic unit” concept to expand the meaning of “provider” under the DSA.
+4. Alleged misinterpretation and misapplication of Article 34 DSA, including the claim that the Commission imposed a retrospective methodology, converted a diligence obligation into an outcome-based requirement, and effectively imposed a general monitoring obligation contrary to Articles 6 and 8 DSA.
+5. Alleged failure by the Commission to meet the required burden of proof, including alleged reversal of that burden and reliance on anecdotal, uncorroborated and methodologically/statistically flawed third-party sources.
+6. Alleged factual and assessment errors in the finding of an Article 34 breach, including Whaleco's claim that its 2024 risk assessment used a platform-specific methodology and reliable data.
+7. Alleged unlawfulness and manifest disproportionality of the €200 million fine, including arguments about the novelty of the DSA regime, the seriousness assessment, cooperation, deterrence and the calculation of the statutory maximum.
+
+**Comparison with T-535/26:** the two published actions each list seven pleas and raise overlapping themes: attribution of liability to PDD, the “single economic unit” concept, Article 34 risk-assessment methodology, evidence/burden of proof, and the fine. The ordering and framing are not identical in the reproduced T-536/26 text: Whaleco's notice begins with procedural-rights arguments, while PDD's notice begins with the challenge to attributing DSA liability to PDD. The reproduced T-536/26 notice also frames its alternative relief around the fines imposed on Whaleco. Do not describe the pleadings as identical.
+
+**Source-quality qualification:** the T-536/26 publication metadata is verified against the Publications Office record, but the detailed pleas above are presently transcribed from a third-party reproduction/translation, not independently checked against the English official notice. Treat the detail as **PROVISIONAL — VERIFY AGAINST OFFICIAL ENGLISH NOTICE**. Do not quote the Polish rendering as if it were the English filing. The official EUR-Lex English record and Publications Office publication page should remain the controlling sources.
+
+**Editorial treatment:** all seven points are Whaleco's pleaded allegations, not findings by the General Court. The Court has not thereby accepted them. Do not copy PDD's pleas into Whaleco's account or imply that the litigation has changed, annulled or suspended the Commission decision.
 
 ### Litigation status
 
