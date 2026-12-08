@@ -44,7 +44,7 @@ Amounts in USD thousands:
 | Net assets | 1,231,522 | 141,647 |
 | Capital contribution during year | 1,000,000 | - |
 
-The accounts show $1bn of capital contribution during 2025 and a $1,000.002bn? No: the investments-in-subsidiaries note records additions of **$1,000,002 thousand** (USD 1.000002bn), taking the closing cost/valuation to $1,001,677 thousand. The balance-sheet summary reports financial assets of $1,001,676 thousand; this one-thousand-dollar difference should be checked against the PDF's presentation/rounding and the relevant note before quoting a reconciled total. Do not silently harmonise the two figures.
+The accounts show a $1bn capital contribution during 2025. Separately, the investments-in-subsidiaries note records additions of **$1,000,002 thousand** (USD 1.000002bn), taking the closing cost/valuation to $1,001,677 thousand. The balance-sheet summary reports financial assets of $1,001,676 thousand; this one-thousand-dollar difference should be checked against the PDF's presentation/rounding and the relevant note before quoting a reconciled total. Do not silently harmonise the two figures.
 
 ### 1.3 Receivables, group balances and liquidity
 
