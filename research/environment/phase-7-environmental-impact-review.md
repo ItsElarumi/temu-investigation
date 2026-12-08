@@ -103,3 +103,11 @@ This is a documentary scoping review, not a full lifecycle assessment. General e
 - BEUC, E-commerce: new challenges for the sustainable transition (April 2025): https://www.beuc.eu/sites/default/files/publications/BEUC-X-2025-036_e-commerce_new_challenges_for_the_sustainable_transition.pdf
 - Park, Waqar and Snyder, Environmental analysis of returnable packaging systems in different eCommerce business and packaging management models, Journal of Industrial Ecology (2024): https://link.springer.com/article/10.1111/jiec.13537
 - SINK Project, Temu sustainability assessment: https://www.sinkproject.com/company/temu-pdd-holdings-inc
+
+## Evidence-register cross-reference
+
+**Central register records:** TEMU-ENV-001 through TEMU-ENV-009.
+
+These are the department's evidence-register records. Company programme statements and sector-level research must remain clearly distinguished.
+
+This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
