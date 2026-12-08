@@ -35,3 +35,8 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Local-only source archives (keep captured binaries and retrieval copies out of Git)
+/evidence/source-archive/official-notices-2026-12-08/
+/evidence/source-archive/originals-2026-12-08/
+/evidence/source-archive/verification-downloads-2026-12-08/
