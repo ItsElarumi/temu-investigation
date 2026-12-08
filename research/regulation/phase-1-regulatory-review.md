@@ -124,7 +124,7 @@ The strongest narrative sequence is procedural rather than sensational: designat
 
 ## Evidence-register cross-reference
 
-**Central register records:** TEMU-REG-001 through TEMU-REG-005; TEMU-ADV-001.
+**Central register records:** TEMU-REG-001 through TEMU-REG-007; TEMU-ADV-001.
 
 The report's internal short labels REG-001 to REG-004 and ADV-001 correspond to the full register IDs listed here. TEMU-REG-005 is the 3 December 2026 Commission supervision-register snapshot added during reconciliation.
 
@@ -139,7 +139,7 @@ The European Commission's supervision register states that it was updated on 3 D
 
 The European Commission's supervision register was checked in its 3 December 2026 version. It identifies Temu as a VLOP, names Whaleco Technology Limited as the EU main-establishment entity, and lists the May 2026 fine, October 2026 action-plan acceptance and 17 November 2026 preliminary findings in its chronology. The Commission's linked full May 2026 decision PDF was identified from the register but could not be retrieved through the capture session; the press release and register are not substitutes for review of the operative decision. The 17 November 2026 findings remain preliminary in the public announcement reviewed.
 
-The action-plan timing is corrected here: the Commission's 26 October announcement gave Temu four months to implement the action plan; it described an interim risk assessment covering a six-month period ending 30 November 2026; and it described an independent audit report due within four months after implementation. On 8 December 2026, the four-month implementation period was still running. No inference about completion or non-completion is made.
+The 26 October publications must be read separately. The Commission press release says Temu had four months to conduct an interim risk assessment covering a six-month period ending 30 November 2026. The accompanying Commission news article says Temu had four months to implement its action plan and separately describes the interim assessment period ending 30 November 2026. Preserve this discrepancy; do not calculate a definitive submission deadline from 30 November. The independent audit report is due within four months after implementation, but the implementation date is not verified. Submission of the interim assessment and implementation status remain unverified.
 
 
 ### Post-decision compliance and litigation status — 8 December 2026
@@ -152,6 +152,13 @@ A separate follow-up record has been added at `research/regulation/post-decision
 
 **Appeal-status correction:** official EU court / Official Journal records establish two separate actions brought on 12 August 2026 and published on 3 November 2026: T-535/26, PDD Holdings v Commission (CELEX 62026TN0535; OJ C/2026/5509), and T-536/26, Whaleco Technology v Commission (CELEX 62026TN0536; OJ C/2026/5510). The previous outstanding item asking whether any appeal existed is superseded. The existence of both actions is verified; their outcomes and later procedural status were not established in the 8 December review.
 
-The detailed grounds in T-535/26 are attributed to PDD Holdings as applicant arguments, not judicial findings. Whaleco's separate grounds require independent review. The two Commission publications dated 26 October phrase the four-month action-plan/interim-assessment period differently; the discrepancy is preserved in the follow-up record. No inference is made about completion of implementation, submission of the interim assessment, the independent audit, or payment of the fine.
+The detailed grounds in T-535/26 and T-536/26 have been checked against their respective official English Official Journal notices. They are each the applicants' pleaded allegations, not judicial findings. Preserve the distinct numbering and wording in the side-by-side comparison; in particular, T-535/26 expressly refers to the 2025 Interim Risk Assessment Report in plea 6, while T-536/26 does not. The two Commission publications dated 26 October phrase the four-month action-plan/interim-assessment period differently; the discrepancy is preserved in the follow-up record. No inference is made about completion of implementation, submission of the interim assessment, the independent audit, or payment of the fine.
 
 Recheck the official court records and Commission supervision record immediately before publication.
+
+
+### Official English litigation-notice verification — 8 December 2026
+
+The official English Official Journal notice for T-535/26 (PDD Holdings v Commission; OJ C/2026/5509; CELEX 62026TN0535) and the separate official English notice for T-536/26 (Whaleco Technology v Commission; OJ C/2026/5510; CELEX 62026TN0536) have been archived locally and their identities checked. The notices were published on 3 November 2026 and record actions brought on 12 August 2026. The seven pleas in each notice are applicants' allegations. They are not findings by the General Court, and filing does not itself suspend or annul the Commission decision.
+
+Local PDF SHA-256 values are recorded in the central source-archive manifest: T-535/26 `82beb3b5f4a52e0bbde6310940aab08b6462de96399168f512d12cb873c88ca9`; T-536/26 `e1b8457df2d38cb0de1a625ffc6863e58909008605fd833acd7f4418b35cdafa`. The detailed comparison is at `research/regulation/t535-t536-litigation-comparison-2026-12-08.md`.
