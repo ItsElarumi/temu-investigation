@@ -1,0 +1,180 @@
+# Temu DSA decision: post-decision compliance and litigation status
+
+**Research cut-off:** 8 December 2026  
+**Department:** UK/EU regulatory scrutiny  
+**Related source record:** TEMU-REG-001  
+**Related report:** [Phase 1 regulatory review](phase-1-regulatory-review.md)
+
+## Executive summary
+
+The European Commission adopted Decision C(2026) 3646 final on 28 May 2026 in Case DSA.100137 – TEMU. The published version is a redacted, information-only text. Its operative Articles 1–6 establish an infringement of Article 34(1) and (2) of the Digital Services Act, impose a €200 million fine jointly and severally on Whaleco Technology Limited and PDD Holdings Inc., require the infringement to be brought to an end, require an action plan by 28 August 2026, and provide for conditional periodic penalty payments if the relevant requirements are not met.
+
+Two actions challenging the Commission decision were brought on 12 August 2026 and published in the Official Journal on 3 November 2026:
+- **T-535/26, PDD Holdings v Commission**.
+- **T-536/26, Whaleco Technology v Commission**.
+
+The Commission accepted Temu's action plan on 26 October 2026. The Board for Digital Services had considered the proposed changes partially adequate and said the plan lacked sufficient detail to assess fully whether it addressed the infringement. The Commission said it clarified key implementation requirements. The Commission's two 26 October publications phrase the four-month period differently; this discrepancy is preserved below.
+
+As at the research cut-off, this review has not independently verified submission of the interim risk assessment, completion of implementation, delivery of the independent audit report, payment of the fine, or any judgment in either court case. The existence of the two actions is verified; their outcome is not established here.
+
+## 1. May 2026 decision: operative provisions
+
+The source reviewed is the Commission's published PDF, *Commission Decision of 28.5.2026 pursuant to Articles 73(1), (3), 74(1), 75 and 76 of Regulation (EU) 2022/2065*, Case DSA.100137 – TEMU, C(2026) 3646 final.
+
+**Publication qualification:** the PDF states that it is made available for information purposes only and that parts have been edited to protect confidential information. It is not an unredacted version.
+
+The operative articles appear on printed pages 107–109 of the 110-page PDF:
+
+| Article | Operative effect |
+|---|---|
+| 1 | Finds that the provider of Temu failed to comply with DSA Article 34(1) and (2) by failing diligently to identify, analyse and assess systemic risks stemming from the design, functioning and use of Temu in the Union, with respect to dissemination of illegal content, including foreseeable negative effects on a high level of consumer protection. The infringement commenced on 3 October 2024 and lasted at least until 29 September 2025. |
+| 2 | Imposes a €200 million fine on Whaleco Technology Limited jointly and severally with PDD Holdings Inc. The decision says payment is due within three months of notification. It also addresses the financial guarantee or provisional-payment arrangements if an action under Article 263 TFEU is brought. |
+| 3 | Requires the provider to bring the infringement effectively to an end insofar as it has not already done so, and not to repeat the conduct or conduct having the same or equivalent effect. |
+| 4 | Requires an action plan setting out necessary measures sufficient to terminate or remedy the infringement, to be communicated to the Digital Services Coordinators, the Commission and the Board no later than 28 August 2026. |
+| 5 | Provides for periodic penalty payments, within the DSA limit, if Articles 3 and 4 are not complied with. This is conditional wording; this decision text alone does not establish that such payments have actually been imposed. |
+| 6 | Names Whaleco Technology Limited and PDD Holdings Inc. as addressees and states that the decision is enforceable under Article 299 TFEU. |
+
+### Important reasoning qualification: recital 403
+
+The Commission stated that Temu had submitted a new risk assessment, RAR 2025, on 30 September 2025. The Commission expressly said that the decision did not assess that risk assessment in depth and that it could not then determine whether the provider had brought the non-compliance to an end. It left that issue to subsequent compliance discussions.
+
+Accordingly:
+- Article 1's period is expressed as lasting **at least until 29 September 2025**.
+- Do not describe the May decision as having determined that the same infringement continued indefinitely after that date.
+- Do not describe RAR 2025 as having been accepted or found compliant by this decision.
+
+### Fine calculation
+
+Recitals 395–398 state that the Commission used the worldwide annual turnover of the group ultimately controlled by PDD Holdings to calculate the 6% statutory ceiling. The decision states that the €200 million fine represented approximately 0.38% of the relevant group's worldwide annual turnover and was below the 6% ceiling. Attribute this calculation to the Commission's reasoning; do not present it as an independently calculated figure.
+
+## 2. Court challenges
+
+### T-535/26 — PDD Holdings v Commission
+
+The General Court's published notice records an action brought on **12 August 2026** by PDD Holdings Inc. against the European Commission. The notice was published on **3 November 2026**.
+
+The published notice says PDD Holdings asks the Court to:
+- annul the Commission decision;
+- alternatively, annul it insofar as it is addressed to PDD Holdings; or
+- further alternatively, annul the €200 million fine in full or in part insofar as it is imposed on PDD Holdings.
+
+The notice sets out seven pleas in law. Among the arguments attributed to PDD Holdings are that the Commission wrongly attributed liability to PDD under Article 34 despite PDD not being the entity designated under Article 33(4); that the Commission wrongly applied the concept of a single economic unit; that procedural and evidential defects affected the decision; that the Commission misinterpreted Article 34; and that the fine was unlawful or disproportionate.
+
+**Editorial treatment:** these are the applicant's pleaded allegations and arguments, not findings by the General Court. The Court has not, in the material reviewed for this note, ruled on their merits.
+
+### T-536/26 — Whaleco Technology v Commission
+
+The Publications Office of the European Union records a separate action, **T-536/26, Whaleco Technology v Commission**, brought on **12 August 2026** and published on **3 November 2026**. Its publication metadata identifies the General Court as corporate author and records CELEX 62026TN0536 / Official Journal identifier C/2026/5510.
+
+This establishes that Whaleco Technology also brought a separate challenge. The full pleading should be reviewed before describing its individual grounds in detail. Do not assume that its grounds are identical to PDD Holdings' grounds.
+
+### Litigation status
+
+**Verified:** both actions were brought on 12 August 2026 and notices were published on 3 November 2026.
+
+**Not established by this research note:** whether either action has since been amended, joined, stayed, dismissed, withdrawn, or decided; whether interim measures were sought or granted; or whether any appeal or other procedural application has been filed. Recheck the official case records immediately before publication.
+
+The fact that an action has been brought does not itself annul the Commission decision. Do not state that the fine has been cancelled or suspended. Equally, do not infer payment or non-payment from the filing notices.
+
+## 3. Commission action-plan acceptance — 26 October 2026
+
+The Commission announced that it had accepted Temu's action plan to remedy the Article 34 risk-assessment infringement.
+
+The Commission described five corrective measures:
+1. Conduct a risk assessment tailored to Temu's own service, using reliable and up-to-date information.
+2. Use reliable metrics and indicators to assess the effectiveness of mitigation measures.
+3. Assess and explain limitations and shortcomings in proactive content moderation, including automated detection, manual review, feedback mechanisms and resource allocation.
+4. Analyse whether recommender and other algorithmic systems may influence or amplify the dissemination of illegal content, using relevant and reliable metrics.
+5. Examine intentional manipulation of the service, including how traders or other recipients might exploit platform features to disseminate potentially illegal product listings.
+
+The Commission said the Board for Digital Services considered the proposed changes **partially adequate** and found the plan insufficiently detailed to fully assess whether it adequately addressed the infringement. The Commission said it took the Board's opinion into account and clarified key implementation requirements.
+
+### Deadline wording discrepancy
+
+Two Commission publications dated 26 October 2026 describe the four-month period differently:
+
+- The press release, **“Commission accepts Temu's action plan to remedy the breach of the Digital Services Act,”** says Temu has four months **to conduct an interim risk assessment** covering a six-month period ending 30 November 2026.
+- The accompanying news article, **“Commission accepts Temu's corrective measures to terminate breach of the Digital Services Act,”** says Temu has four months **to implement its action plan**, and separately says it must conduct an interim risk assessment covering the six-month period until 30 November 2026.
+
+Do not silently collapse these two formulations into one. Preserve the exact page titles and wording in any later clarification request. The Commission also says the measures are subject to an external and independent audit, with the audit report due within four months after implementation. If the auditor makes recommendations, Temu is to report back to the Commission within one month on their implementation.
+
+### Status of milestones at the research cut-off
+
+| Milestone | Status as at 8 December 2026 |
+|---|---|
+| Action plan | Commission acceptance announced 26 October 2026 |
+| Board opinion | Partially adequate; Commission says it clarified key implementation requirements |
+| Four-month implementation / assessment period | Commission publications describe this differently; preserve discrepancy |
+| Interim risk assessment covering period to 30 November 2026 | Required by Commission announcement; submission not independently verified |
+| Implementation of action plan | Completion not independently verified |
+| Independent audit | Required after implementation; report deadline runs from implementation; no report located in this review |
+| Periodic penalty payments under May decision | Conditional provision identified; no evidence in the reviewed sources establishes that payments have been imposed |
+
+The absence of a located public report is not proof that a report was not submitted, that implementation did not occur, or that the Commission has taken no further steps. Regulatory exchanges may not all be public.
+
+## 4. Separate Article 35 preliminary findings — 17 November 2026
+
+On 17 November 2026, the Commission announced separate **preliminary findings** that Temu had failed to put in place reasonable, proportionate and effective measures to mitigate the risk of illegal products being offered on its platform.
+
+The Commission's announcement described preliminary concerns about:
+- ineffective controls to check product compliance;
+- a weak content moderation system; and
+- an ineffective system of sanctions.
+
+These are preliminary findings, not a final infringement decision. They concern a separate DSA obligation and must not be conflated with the May 2026 final Article 34 decision or the October action-plan acceptance.
+
+## 5. Documentary and reporting guidance
+
+Use the following distinctions in narration, graphics and captions:
+
+- **May 2026:** “The Commission found…” / “The Commission imposed a €200 million fine…”
+- **Court cases:** “PDD Holdings and Whaleco Technology brought separate actions challenging the decision…” Do not say they won, lost, or that the fine was overturned.
+- **Pleadings:** “PDD Holdings argues/alleges…” Attribute each ground to the applicant.
+- **October 2026:** “The Commission accepted Temu's action plan…” Do not translate acceptance into proof of successful implementation.
+- **Board opinion:** retain “partially adequate” and the Commission's statement that it clarified requirements.
+- **Interim assessment and audit:** describe as required/committed milestones until the relevant submission and completion are verified.
+- **November 2026:** “The Commission preliminarily found…” and identify this as separate Article 35 proceedings.
+
+Do not use the existence of the two court challenges to imply that the Commission's findings are false. Do not use the Commission's decision to imply that the applicants' arguments have already been rejected by a court.
+
+## 6. Outstanding verification tasks
+
+1. Obtain and preserve the full published notices/pleadings for both T-535/26 and T-536/26; review Whaleco's grounds independently.
+2. Recheck both official court records for procedural developments and any judgment.
+3. Seek confirmation from the Commission, or locate a public record, of whether the interim risk assessment was submitted and what the Commission has said about it.
+4. Verify the actual date on which the action-plan measures were implemented, if implementation is reported, before calculating the independent-audit deadline.
+5. Locate and preserve the independent audit report if it becomes public; assess its scope, independence, limitations and recommendations.
+6. Verify the fine's payment or guarantee status only through a reliable public record or an attributable statement. Do not infer it from the court actions.
+7. Preserve the two 26 October Commission pages and request clarification of their different descriptions of the four-month period.
+8. Obtain Temu/PDD/Whaleco's responses to the specific issues raised in this report before publication.
+
+## 7. Source list
+
+### Primary Commission sources
+
+- European Commission, **“Commission fines Temu €200 million for breaching the Digital Services Act,”** 28 May 2026: https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act
+- European Commission, **“Commission accepts Temu's action plan to remedy the breach of the Digital Services Act,”** 26 October 2026: https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act
+- European Commission, **“Commission accepts Temu's corrective measures to terminate breach of the Digital Services Act,”** 26 October 2026: https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-corrective-measures-terminate-breach-digital-services-act
+- European Commission, **“Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products,”** 17 November 2026: https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal
+- European Commission, **“Supervision of the designated very large online platforms and search engines under DSA,”** Temu enforcement chronology: https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses
+
+### Primary court / Official Journal sources
+
+- General Court, **T-535/26, PDD Holdings v Commission**, action brought 12 August 2026, published 3 November 2026; CELEX 62026TN0535; OJ C/2026/5509: https://op.europa.eu/en/publication-detail/-/publication/38c1944e-d728-11f1-b0c5-01aa75ed71a1/language-en
+- General Court, **T-536/26, Whaleco Technology v Commission**, action brought 12 August 2026, published 3 November 2026; CELEX 62026TN0536; OJ C/2026/5510: https://op.europa.eu/en/publication-detail/-/publication/2a35d309-d728-11f1-b0c5-01aa75ed71a1/language-en
+- CURIA / InfoCuria published document for T-535/26: https://juris.curia.europa.eu/juris/document/document.jsf?docid=316705&doclang=EN
+
+### Local source archive
+
+The full Commission decision PDF is held locally at:
+
+`evidence/source-archive/originals-2026-12-08/commission-dsa-decision-2026-05-28.pdf`
+
+SHA-256:
+`37e964642d9ce1865e85ccc027beb51358fb7c37971aa881ff5fe978102cf2da`
+
+The hash identifies the saved bytes; it does not independently establish the truth of the decision's findings. The published PDF is redacted and marked information-only.
+
+## Limitations
+
+This is a public-record review as at 8 December 2026, not legal advice, a complete court-docket audit, or proof of compliance/non-compliance with the action plan. It does not establish the status of confidential Commission-supervision exchanges, the fine's payment, or the final outcome of either court action. Recheck primary records before publication.
