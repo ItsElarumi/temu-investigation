@@ -140,3 +140,11 @@ The most important transparency gap remaining is not simply the number of compan
 ## 9. Evidence IDs
 
 See the central evidence register for records TEMU-CORP-001 through TEMU-CORP-010. The register records source type, status, limitations and next verification action for each item.
+
+## Evidence-register cross-reference
+
+**Central register records:** TEMU-CORP-001 through TEMU-CORP-010.
+
+These are the department's evidence-register records. The register mapping does not replace review of the complete underlying company filings.
+
+This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
