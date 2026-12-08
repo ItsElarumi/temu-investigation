@@ -51,3 +51,21 @@ sha256sum -c SHA256SUMS
 ```
 
 This inventory is an audit record, not a publication-readiness approval.
+
+## European Commission DSA decision PDF
+
+| Evidence ID | Local filename | Official source | SHA-256 |
+|---|---|---|---|
+| TEMU-REG-001 | `commission-dsa-decision-2026-05-28.pdf` | [European Commission decision C(2026) 3646 final, case DSA.100137](https://ec.europa.eu/newsroom/dae/redirection/document/133603) | `37e964642d9ce1865e85ccc027beb51358fb7c37971aa881ff5fe978102cf2da` |
+
+The investigator downloaded this document from the official Commission Newsroom document link on 8 December 2026. The local PDF begins with `%PDF-`; `pdfinfo` identified 110 pages, no encryption and 1,037,966 bytes; `pdftotext` extracted the Commission title, case number, date and decision reference. The local SHA-256 is recorded above. The document identifies itself as Commission Decision C(2026) 3646 final, adopted 28 May 2026.
+
+**Qualification:** The Commission's opening notice says the document is made available for information purposes and that portions have been edited to protect confidential information. The local file has not yet been compared byte-for-byte against a second independent download. The hash records the preserved local bytes; it does not prove more than the source and document checks described here.
+
+## OPSS source endpoint comparison
+
+On 8 December 2026, fresh comparison downloads were retrieved from each official OPSS asset URL and compared with the three preserved local PDFs using `cmp -s`. All three results were `EXACT MATCH`. The manifest now records TEMU-UKPS-001 to TEMU-UKPS-003 as `ARCHIVED_VERIFIED`, limited to byte identity with the official asset endpoint as retrieved on the comparison date.
+
+The comparison copies remain in the local directory `evidence/source-archive/verification-downloads-2026-12-08/`; they are not published. The preserved originals and `SHA256SUMS` remain in `originals-2026-12-08/`.
+
+
