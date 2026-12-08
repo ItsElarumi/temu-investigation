@@ -59,11 +59,11 @@ The ASA upheld the complaint about two particular paid Facebook ads. It found th
 
 ### OPSS product-report PDFs
 
-The three official one-page PDFs were downloaded locally on 8 December 2026. `pdfinfo` identified each as a one-page A4 PDF, and `pdftotext` extracted the matching OPSS case identifiers and recall content. SHA-256 values were calculated with `sha256sum` and entered in the manifest. The files remain `ARCHIVED_UNVERIFIED`: the hashes have not yet been independently recomputed from final repository-preserved copies, and the public GitHub repository does not yet contain the binary files. The notices also record corrective actions, including recalls and/or listing removal; those actions must remain part of any account.
+Historical note from the initial capture stage: the three PDFs had been downloaded and hashed, but the later endpoint byte comparison had not yet been performed. The provisional `ARCHIVED_UNVERIFIED` status was superseded by the exact-byte comparison recorded in the verification update below. The notices also record corrective actions, including recalls and/or listing removal; those actions must remain part of any account.
 
 ### Commission fine decision PDF
 
-The Commission's VLOP supervision register links a full decision PDF for the 28 May 2026 fine. The link was identified but the PDF could not be retrieved through this capture session. The public press release was reviewed, but the operative provisions, appeal/court status and full decision reasoning remain outstanding. Do not describe the underlying decision as fully archived or fully reviewed.
+Historical note from the initial capture stage: the Commission decision PDF had not yet been retrieved. This was superseded by the later local capture and identity checks documented below. The preserved version is information-only and redacted in part; its local capture does not replace review of subsequent court or regulatory developments.
 
 
 ## Browser extraction provenance
