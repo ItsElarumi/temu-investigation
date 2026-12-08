@@ -41,7 +41,7 @@ The seven pleas, summarised from the published English notice:
 
 The Publications Office's official record verifies the separate action, applicant, case number, filing date and publication date. It gives CELEX 62026TN0536, ELI C/2026/5510/oj and Official Journal identifier C_202605510.
 
-The official EUR-Lex English text could not be retrieved in this research session because the endpoint returned an automated-access verification page. A third-party legal database reproduces a Polish-language rendering of the notice. The following summary is therefore **provisional and must be checked against the official English notice before quotation or final publication**.
+The Publications Office metadata identifies the notice as an English-language publication (CELEX 62026TN0536; ELI C/2026/5510/oj), but the linked EUR-Lex endpoint returned an automated-access verification page in this review. A third-party legal database reproduces a Polish-language rendering of the Official Journal notice. The following is a working translation of that reproduction, not a transcription of the English original; it remains **provisional and must be checked against the official English-format notice before quotation or final publication**.
 
 The reproduced notice reports that Whaleco seeks:
 1. Annulment of the Commission decision.
@@ -53,15 +53,15 @@ The seven pleas as reported in that reproduced rendering:
 1. **Procedure and fundamental rights:** alleged infringement of Whaleco's rights of defence, right to a fair hearing and good administration, including allegedly disproportionate restrictions on access to the file, reliance on an incomplete/unreliable file and failure to examine third-party evidence objectively and diligently.
 2. **Attribution of liability to PDD:** alleged unlawful attribution of liability to PDD Holdings under Article 34(1) and (2) DSA despite PDD not being the addressee of an Article 33(4) designation decision.
 3. **Single economic unit:** alleged breach of personal liability, legality, legal certainty and presumption of innocence through use of the “single economic unit” concept to expand “provider” under the DSA.
-4. **Article 34 interpretation:** alleged retrospective imposition of a methodology, conversion of a diligence obligation into an outcome-based requirement, and a de facto general monitoring obligation contrary to Articles 6 and 8 DSA.
+4. **Article 34 interpretation:** alleged retrospective imposition of a methodology, conversion of a diligence obligation into an outcome-based requirement, and a de facto general monitoring obligation contrary to Articles 6 and 8 DSA. The Polish reproduction has an awkward further phrase about ex post requirements being “uninformative” and “unreliable”; do not silently replace it with the different “neither clear nor foreseeable” wording in PDD's notice.
 5. **Burden and standard of proof:** alleged reversal of the burden of proof and reliance on anecdotal, uncorroborated and methodologically/statistically flawed third-party sources.
-6. **Factual and assessment errors:** Whaleco's reported argument that its 2024 risk assessment used a platform-specific methodology and reliable data.
-7. **Fine:** alleged unlawfulness and manifest disproportionality of the €200 million fine, including arguments about the novelty of the DSA regime, seriousness, cooperation, deterrence and the statutory maximum.
+6. **Factual and assessment errors:** Whaleco's reported argument that its 2024 risk assessment used a platform-specific methodology, calculated risk levels using platform-specific and external data, and assessed the factors listed in Article 34(2) DSA. Unlike PDD's sixth plea, the reproduced Whaleco notice does not refer to the 2025 Interim Risk Assessment Report.
+7. **Fine:** alleged unlawfulness and manifest disproportionality of the €200 million fine, including arguments about the novelty of the DSA regime, seriousness, cooperation, deterrence and calculation of the statutory maximum by reference to PDD rather than Whaleco.
 
 **Primary publication metadata:** Publications Office record, CELEX 62026TN0536 / C/2026/5510: https://op.europa.eu/en/publication-detail/-/publication/2a35d309-d728-11f1-b0c5-01aa75ed71a1/language-en  
 **Third-party reproduction used only to provisionally transcribe the detailed grounds:** OpenLEX Polish-language reproduction: https://sip.lex.pl/akty-prawne/dzienniki-UE/sprawa-t-536-26-skarga-wniesiona-w-dniu-12-sierpnia-2026-whaleco-technology-72650711
 
-Do not quote the Polish rendering as though it were the English filing. Verify the precise wording and any translation differences against the official English OJ notice.
+Do not quote the Polish rendering as though it were the English filing. The notice states that the language of the proceedings is English, and the Publications Office catalogue lists English formats, but the direct official text endpoint was blocked in this research capture. Verify the precise wording and translation differences against the official English OJ notice.
 
 ## 3. Comparison
 
@@ -87,7 +87,7 @@ Do not quote the Polish rendering as though it were the English filing. Verify t
 
 ## 4. Procedural status and open checks
 
-The public records reviewed for this note verify the filing and publication of the two actions. This review did not establish whether later procedural orders, interim-measure applications, amendments, joinder decisions or judgments have been issued. Absence of a later item from the search results is not proof that no such item exists. Check the live CURIA case records again immediately before publication.
+The public records reviewed for this note verify the filing and publication of the two actions. A search as at 8 December 2026 located the published notices but did not locate a later public procedural order or judgment. This is not proof that no later procedural step exists. The Commission's DSA supervision page, updated 3 December 2026, lists Temu enforcement entries through the 17 November preliminary findings but is not a court docket. Check the live CURIA case records directly immediately before publication.
 
 Do not infer that the fine has been paid, guaranteed, suspended, cancelled or remains unpaid from the filing notices alone.
 
