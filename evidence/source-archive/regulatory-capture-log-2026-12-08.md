@@ -91,3 +91,36 @@ The investigator subsequently checked that each file begins with the PDF signatu
 
 This closes the local checksum-recomputation task. It does not establish publisher authenticity or version identity. The three manifest records therefore remain `ARCHIVED_UNVERIFIED` pending comparison against the official publisher copies and claim-level review. The local command output is investigator-reported, not independently reproduced by this report.
 
+## Verification update — OPSS byte comparison and Commission decision capture
+
+**Update date:** 8 December 2026. This section supersedes earlier statements in this log that the three OPSS PDFs remained unverified or that the Commission decision PDF could not be retrieved.
+
+### OPSS exact-byte comparison
+
+The investigator downloaded fresh comparison copies from the same three official `assets.publishing.service.gov.uk` asset URLs and compared each against the preserved local original with `cmp -s`. All three returned `EXACT MATCH`:
+
+- TEMU-UKPS-001 / `heater.pdf` — exact byte match.
+- TEMU-UKPS-002 / `microphone.pdf` — exact byte match.
+- TEMU-UKPS-003 / `magnetic-balloons.pdf` — exact byte match.
+
+The earlier checks also remain recorded: valid `%PDF-` signatures, one-page A4 identification by `pdfinfo`, expected title and PSD identifiers extracted by `pdftotext`, independent SHA-256 recomputation, and `sha256sum -c SHA256SUMS` returning `OK` for all three. The manifest status for these three records is now `ARCHIVED_VERIFIED`. This status refers to the preserved bytes matching the current official asset endpoint on the comparison date; it does not enlarge the scope of the product-specific recall findings.
+
+### European Commission decision PDF
+
+The official Commission DSA supervision register's document link was retrieved at `https://ec.europa.eu/newsroom/dae/redirection/document/133603`. The downloaded local file is:
+
+- Path: `evidence/source-archive/originals-2026-12-08/commission-dsa-decision-2026-05-28.pdf`
+- Document: Commission Decision `C(2026) 3646 final`, case `DSA.100137`, dated 28 May 2026.
+- PDF: 110 pages; 1,037,966 bytes; unencrypted; PDF signature `%PDF-`.
+- SHA-256: `37e964642d9ce1865e85ccc027beb51358fb7c37971aa881ff5fe978102cf2da`.
+- Text extraction from the opening pages identifies the Commission, case number, date and decision reference.
+
+The decision's own opening notice says the text is made available for information purposes and parts have been edited to protect confidential information. Its operative provisions include a finding under DSA Article 34(1) and (2), a €200 million fine imposed jointly and severally on Whaleco Technology Limited and PDD Holdings Inc., and directions concerning ending the infringement and an action plan. The document is not a finding that every product on Temu is illegal or unsafe. Appeal/court status and subsequent compliance developments require separate research.
+
+The local Commission PDF has been downloaded and hashed, but no second independent byte-for-byte download comparison has yet been performed. The manifest records the source and local hash; do not describe this as a second-copy byte comparison.
+
+### Preservation location
+
+The OPSS originals, the Commission decision PDF and the local `SHA256SUMS` remain in the local Termux archive and are not committed as binary files to the public repository. The separate OPSS comparison downloads are retained under `evidence/source-archive/verification-downloads-2026-12-08/` for auditability. The public manifest and inventory contain the identifiers, paths and hashes.
+
+
