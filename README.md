@@ -2,7 +2,7 @@
 
 **Project:** Elarumi Investigates — TEMU
 **Repository:** `temu-investigation`
-**Status:** Research setup / not yet publication-ready
+**Status:** Eight department desk reviews and a cross-department audit completed; not publication-ready
 **Coverage:** Global marketplace, with a focus on UK consumers and relevant UK/EU regulation
 **Deliverables:** Investigative report (Markdown, PDF and HTML) and a 60–90 minute documentary.
 
