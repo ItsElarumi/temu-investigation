@@ -123,3 +123,11 @@ This review does not determine which Temu or Whaleco legal entity is subject to 
 ---
 
 **Status:** Initial documentary review completed. Original statement verification, manufacturing-origin disclosure checks, legal-entity analysis, independent worker-centred research and right of reply remain outstanding.
+
+## Evidence-register cross-reference
+
+**Central register records:** TEMU-SC-001 through TEMU-SC-007.
+
+These are the department's evidence-register records. Each claim must still be matched to the specific supporting source before publication.
+
+This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
