@@ -140,3 +140,14 @@ The European Commission's supervision register states that it was updated on 3 D
 The European Commission's supervision register was checked in its 3 December 2026 version. It identifies Temu as a VLOP, names Whaleco Technology Limited as the EU main-establishment entity, and lists the May 2026 fine, October 2026 action-plan acceptance and 17 November 2026 preliminary findings in its chronology. The Commission's linked full May 2026 decision PDF was identified from the register but could not be retrieved through the capture session; the press release and register are not substitutes for review of the operative decision. The 17 November 2026 findings remain preliminary in the public announcement reviewed.
 
 The action-plan timing is corrected here: the Commission's 26 October announcement gave Temu four months to implement the action plan; it described an interim risk assessment covering a six-month period ending 30 November 2026; and it described an independent audit report due within four months after implementation. On 8 December 2026, the four-month implementation period was still running. No inference about completion or non-completion is made.
+
+
+### Post-decision compliance and litigation status — 8 December 2026
+
+A separate follow-up record has been added at `research/regulation/post-decision-compliance-status-2026-12-08.md`. It reviews the operative Articles 1–6 of Commission Decision C(2026) 3646 final, the Commission's 26 October 2026 action-plan acceptance, the separate 17 November 2026 preliminary Article 35 findings, and the subsequent court challenges.
+
+**Appeal-status correction:** official EU court / Official Journal records establish two separate actions brought on 12 August 2026 and published on 3 November 2026: T-535/26, PDD Holdings v Commission (CELEX 62026TN0535; OJ C/2026/5509), and T-536/26, Whaleco Technology v Commission (CELEX 62026TN0536; OJ C/2026/5510). The previous outstanding item asking whether any appeal existed is superseded. The existence of both actions is verified; their outcomes and later procedural status were not established in the 8 December review.
+
+The detailed grounds in T-535/26 are attributed to PDD Holdings as applicant arguments, not judicial findings. Whaleco's separate grounds require independent review. The two Commission publications dated 26 October phrase the four-month action-plan/interim-assessment period differently; the discrepancy is preserved in the follow-up record. No inference is made about completion of implementation, submission of the interim assessment, the independent audit, or payment of the fine.
+
+Recheck the official court records and Commission supervision record immediately before publication.
