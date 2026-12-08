@@ -117,3 +117,11 @@ The existence of proceedings or preliminary concerns must not be presented as a 
 ---
 
 **Status:** Initial documentary review completed. Current implementation of EU commitments, UK-specific applicability, original ad preservation, independent price sampling and right of reply remain outstanding.
+
+## Evidence-register cross-reference
+
+**Central register records:** TEMU-ADV-002 through TEMU-ADV-006.
+
+TEMU-ADV-001 is recorded in the Phase 1 regulatory review because it concerns the ASA ruling; see that report for the primary discussion.
+
+This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
