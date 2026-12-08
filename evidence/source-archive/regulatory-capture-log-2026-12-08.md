@@ -82,3 +82,12 @@ On 8 December 2026, the investigator ran `pdfinfo`, `pdftotext -layout` and `sha
 - `magnetic-balloons.pdf`: Cute Pet Series magnetic reusable water balloons; PSD 2412-0015; one page; SHA-256 `26d8c992138e03bcd2eb2e89c4f6394b9d4e4fa090bfc76ddc8f293ff614897c`.
 
 The local command output was supplied in the research conversation. This log records the investigator-reported results; it is not itself an independent reproduction of the command execution.
+
+## Local-only OPSS archive and checksum verification
+
+On 8 December 2026, the three OPSS PDFs were retained in the investigator's local Termux archive at `evidence/source-archive/originals-2026-12-08/`. The PDFs and the adjacent `SHA256SUMS` file were intentionally not committed to the public repository. A public inventory records the local filenames, official source URLs, and SHA-256 values at [local archive inventory](local-archive-inventory-2026-12-08.md).
+
+The investigator subsequently checked that each file begins with the PDF signature `%PDF-`, independently recomputed all three SHA-256 values, and ran `sha256sum -c SHA256SUMS`. The command output reported `OK` for heater.pdf, microphone.pdf and magnetic-balloons.pdf. Each recomputed digest matched the manifest.
+
+This closes the local checksum-recomputation task. It does not establish publisher authenticity or version identity. The three manifest records therefore remain `ARCHIVED_UNVERIFIED` pending comparison against the official publisher copies and claim-level review. The local command output is investigator-reported, not independently reproduced by this report.
+
