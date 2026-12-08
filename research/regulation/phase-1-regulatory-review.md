@@ -121,3 +121,15 @@ The strongest narrative sequence is procedural rather than sensational: designat
 - European Commission, “Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products,” 17 November 2026: https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal
 - European Commission, “Supervision of the designated very large online platforms and search engines under DSA,” updated 3 December 2026: https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses
 - Advertising Standards Authority, “ASA Ruling on Whaleco UK Ltd t/a Temu,” 18 February 2026: https://www.asa.org.uk/rulings/whaleco-uk-ltd-a25-1309492-whaleco-uk-ltd.html
+
+## Evidence-register cross-reference
+
+**Central register records:** TEMU-REG-001 through TEMU-REG-005; TEMU-ADV-001.
+
+The report's internal short labels REG-001 to REG-004 and ADV-001 correspond to the full register IDs listed here. TEMU-REG-005 is the 3 December 2026 Commission supervision-register snapshot added during reconciliation.
+
+This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
+
+### Regulatory register update — 3 December 2026
+
+The European Commission's supervision register states that it was updated on 3 December 2026. Its Temu chronology lists the 17 November 2026 preliminary findings as the latest Temu-specific enforcement entry displayed. This is a dated snapshot of the public register, not confirmation that no later confidential or unpublished regulatory exchange occurred. The register should be checked again immediately before publication.
