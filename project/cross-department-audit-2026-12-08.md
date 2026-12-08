@@ -41,7 +41,7 @@ The CSV was checked with a quote-aware parser. All 57 data rows have the expecte
 
 The Commission's latest reviewed supervision page still lists the sequence of Temu DSA actions through the 17 November 2026 preliminary findings. Those November findings concern Article 35 risk-mitigation measures and remain preliminary; they are distinct from the May 2026 €200 million decision concerning the risk-assessment obligation.
 
-The Commission's 26 October 2026 action-plan announcement described an interim risk assessment covering a six-month period ending 30 November 2026 and an independent audit after implementation. That milestone has passed. The audit has not verified whether Temu submitted the assessment, completed the plan, or supplied the audit report. This is an outstanding verification request, not evidence of failure.
+The Commission's 26 October 2026 action-plan announcement gave Temu four months to implement the action plan, described an interim risk assessment covering a six-month period ending 30 November 2026, and required an external independent audit after implementation, with the audit report due within four months after implementation. As at the audit date of 8 December 2026, the four-month implementation period had not yet elapsed. The investigation has not verified whether the interim assessment was submitted or what implementation progress has been made. This is an outstanding verification request, not evidence of failure.
 
 The CPC Network accepted Temu's consumer-protection commitments on 26 November 2026. The commitments are described as applying to EU/EEA versions. Do not automatically present them as UK legal obligations or as proof that implementation has been completed.
 
@@ -105,3 +105,8 @@ The next stage should be evidence reconciliation and primary-source verification
 - European Commission, acceptance of Temu's DSA action plan, 26 October 2026: https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act
 - European Commission, preliminary DSA findings on Temu, 17 November 2026: https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal
 - European Commission / CPC Network, Temu consumer-protection commitments, 26 November 2026: https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/market-places-and-digital-services_en
+
+
+## 7. Correction note — DSA action-plan timing
+
+A previous version of this audit incorrectly described the 30 November 2026 assessment-period end as though it were the end of the four-month implementation period. The Commission's 26 October 2026 announcement distinguishes these milestones: four months to implement the plan; an interim risk assessment covering the six-month period until 30 November 2026; and an external independent audit report due within four months after implementation. As at 8 December 2026, the four-month implementation period had not yet elapsed. The earlier wording is superseded and must not be repeated.
