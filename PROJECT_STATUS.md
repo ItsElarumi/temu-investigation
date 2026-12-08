@@ -1,30 +1,38 @@
 # Project status
 
-**Project:** TEMU — Beyond the Bargain
-**Last updated:** 2026-12-08
-**Overall status:** Setup scaffold created; research not yet independently verified.
+**Project:** TEMU — Beyond the Bargain  
+**Last updated:** 2026-12-08  
+**Overall status:** Eight department desk reviews and a cross-department consistency audit have been completed. The investigation is **not publication-ready**.
 
 ## Current state
 
-- [x] Project scope and deliverables defined
+- [x] Project scope, deliverables and editorial rules defined
+- [x] Public GitHub repository created
 - [x] Public-repository safety rules documented
-- [x] Initial research departments established
-- [x] Evidence-register structure created
-- [x] Methodology and right-of-reply templates created
-- [ ] Create remote Git repository
-- [ ] Verify each initial regulatory lead against its original source
-- [ ] Collect and index primary sources
-- [ ] Conduct department research
-- [ ] Request expert and consumer interviews
-- [ ] Send Temu right-of-reply questions
-- [ ] Complete report fact-check
-- [ ] Complete documentary fact-check and edit
-- [ ] Complete legal, privacy, copyright and publication review
+- [x] Research methodology and evidence register established
+- [x] Eight department desk reviews completed (regulation, product safety, privacy, supply chain/labour, advertising, consumer rights, environment and corporate structure)
+- [x] Cross-department consistency audit completed
+- [x] Duplicate evidence-register ID identified and corrected while retaining the superseded lead for provenance
+- [ ] Reconcile evidence IDs consistently between every report and the central register
+- [ ] Archive and hash all material primary-source documents and relevant historical versions
+- [ ] Recheck current regulatory status, including post-30 November 2026 Temu DSA action-plan milestones
+- [ ] Review outstanding company accounts and corporate disclosures
+- [ ] Verify the third-party-hosted Modern Slavery Statement against a company-controlled original
+- [ ] Complete technical and independent verification of privacy, product-safety and environmental claims
+- [ ] Send Temu the right-of-reply questions and record the contact route, date, deadline and response
+- [ ] Complete report fact-check and independent editorial review
+- [ ] Complete documentary fact-check, script edit and source-to-scene verification
+- [ ] Complete legal, privacy, copyright, source-safety and publication review
 
-## Important status note
+## Important status notes
 
-Items in the initial evidence register are **research leads**, not final findings. Verify the exact document, date, scope, legal status and any appeal or subsequent development before citing them as current facts.
+- The central evidence register contains 57 records. A duplicate initial privacy-policy lead has been relabelled TEMU-PRI-007 and marked superseded; the verified company-policy record remains TEMU-PRI-001.
+- The right-of-reply document is still a draft and has **not** been sent. No failure to respond can be reported.
+- Department reports are desk-research reviews, not final legal opinions, accredited product testing, a complete lifecycle assessment, or independent verification of company operations.
+- The European Commission's 17 November 2026 DSA Article 35 findings remain preliminary in the latest reviewed public record. The 30 November 2026 interim-assessment milestone described in the October action-plan announcement has passed; the investigation has not yet verified the implementation or audit outcome. Do not infer non-compliance from the absence of a located update.
+- Group-level PDD Holdings financial reporting must not be presented as Temu-only financial data.
+- Public availability of this repository does not mean its contents are verified or cleared for publication.
 
 ## Next action
 
-Initialize the local Git repository, review the files, then create a public remote repository named `temu-investigation`. Keep sensitive research material outside this public repository.
+Complete the evidence-ID crosswalk and primary-source archive, then obtain the missing right-of-reply and regulatory follow-up evidence before drafting final conclusions. Keep private source identities, personal data, credentials, unredacted correspondence and sensitive research material outside the public repository.
