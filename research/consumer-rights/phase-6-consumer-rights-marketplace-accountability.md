@@ -125,3 +125,11 @@ The Terms of Use reviewed state that people under 18 are not permitted to use Te
 - Consumer Rights Act 2015: https://www.legislation.gov.uk/ukpga/2015/15/body
 - Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulation 30: https://www.legislation.gov.uk/uksi/2013/3134/regulation/30
 - CMA, Unfair commercial practices guidance, updated 18 November 2025: https://www.gov.uk/government/publications/unfair-commercial-practices-cma207/unfair-commercial-practices
+
+## Evidence-register cross-reference
+
+**Central register records:** TEMU-CONS-001 through TEMU-CONS-008.
+
+These are the department's evidence-register records. Each claim must still be matched to the specific supporting source before publication.
+
+This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
