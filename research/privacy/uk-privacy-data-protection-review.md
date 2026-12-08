@@ -126,3 +126,10 @@ The DPC's published complaints guidance explains that individuals can raise conc
 
 The regulator-register check adds one verifiable administrative fact: Whaleco Technology Limited appears on the ICO fee register under Temu's name. It does not add a Temu-specific privacy enforcement finding. Any future claim about an investigation or breach must be supported by a named regulator document and its procedural status.
 
+## Evidence-register cross-reference
+
+**Central register records:** TEMU-PRI-001 through TEMU-PRI-006; TEMU-PRI-007 (superseded).
+
+TEMU-PRI-007 is retained only for audit provenance and is superseded. Do not cite it as evidence. The verified company policy is TEMU-PRI-001.
+
+This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
