@@ -105,7 +105,7 @@ The document says the income statement was omitted from the filing copy under th
 
 Companies House records full accounts made up to 31 December 2025, filed 30 September 2026 (23 pages). The corporate research file previously captured headline figures and noted FRS 101 disclosure exemptions. This addendum does not claim a complete independent re-extraction of every page of the Whaleco UK PDF. Before final publication, verify the figures and notes directly against that 23-page original and preserve its exact source bytes and hash in the local archive.
 
-## 4. Implications for the corporate-structure phase
+## 5. Implications for the corporate-structure phase
 
 1. The Irish entity's own accounts identify it as providing transaction-related services through Temu and corporate support services to affiliates. This is stronger evidence of its described role than the UK terms/privacy policy alone, but it remains a company-authored description.
 2. The Irish entity's reported service revenue is substantial and increased year-on-year, but the filing does not disclose the revenue split between transaction services and group support services. It must not be described as Temu GMV or group turnover.
@@ -114,7 +114,7 @@ Companies House records full accounts made up to 31 December 2025, filed 30 Sept
 5. PDD Holdings consolidated reporting must remain separate from each subsidiary's individual accounts. No subsidiary-level figure should be substituted for group figures or vice versa.
 6. The audit opinion is not a certification of platform conduct, product safety, consumer protection, privacy compliance or the effectiveness of internal controls.
 
-## 5. Outstanding verification and right-of-reply questions
+## 6. Outstanding verification and right-of-reply questions
 
 - Obtain a clear explanation of the Companies House “dormant company” filing descriptor for Temu Payments UK Limited and whether the accounts were filed under the correct statutory category.
 - Ask what functions Temu Payments UK Limited actually performed during 2025 and whether it processed, facilitated, or merely supported any payment activity.
@@ -126,12 +126,38 @@ Companies House records full accounts made up to 31 December 2025, filed 30 Sept
 - Verify Whaleco UK Limited's 2025 figures directly from the 23-page filing and compare them with 2024.
 - Preserve the complete official filings locally, compute SHA-256 hashes, and add page-level source references to the evidence register.
 
-## 6. Sources
+## 7. Sources
 
 1. Companies House, Whaleco Technology Limited UK Branch filing history and 2025 accounts (company FC042963; Irish registration 723548): https://find-and-update.company-information.service.gov.uk/company/FC042963/filing-history
 2. Companies House, Whaleco UK Limited filing history (company 14476358): https://find-and-update.company-information.service.gov.uk/company/14476358/filing-history
 3. Companies House, Temu Payments UK Limited filing history (company 14476643): https://find-and-update.company-information.service.gov.uk/company/14476643/filing-history
 4. Companies House, Temu Payments UK Limited 2025 filed accounts: https://find-and-update.company-information.service.gov.uk/company/14476643/filing-history/MzU0ODE4MDc2OWFkaXF6a2N4/document
 5. Companies House, Whaleco Technology Limited 2025 filed accounts via UK branch: https://find-and-update.company-information.service.gov.uk/company/FC042963/filing-history/MzU0ODk0NTQ2NGFkaXF6a2N4/document
+6. US Securities and Exchange Commission, PDD Holdings Inc. 2025 Form 20-F, filed 29 April 2026: https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm
 
 **Status remains NOT READY for publication.** This addendum is a research note, not an independent audit, legal opinion, or determination of wrongdoing.
+
+
+## 3. PDD Holdings Inc. — group-level context (2025 Form 20-F)
+
+PDD Holdings Inc.'s 2025 Form 20-F was filed with the US Securities and Exchange Commission on 29 April 2026. It is a consolidated annual report for the wider PDD Holdings group, which operates both Pinduoduo and Temu. It is not a standalone Temu annual report.
+
+The filing reports total group revenue of RMB431,845.7 million (US$61,753.1 million) for 2025, compared with RMB393,836.1 million for 2024. It divides revenue into:
+- Online marketing services and others: RMB217,783.0 million (US$31,142.6 million), 50.4% of group revenue.
+- Transaction services: RMB214,062.7 million (US$30,610.6 million), 49.6% of group revenue.
+
+The filing describes online marketing services as merchant-paid services for product listings and advertising on the group's platforms. Transaction services include fees from merchants for completed sales on the group's platforms. It also says the group does not control merchant-provided products during the transactions. These descriptions are group-level disclosures and must not be attributed solely to Temu.
+
+**Critical limitation:** the 20-F does not provide a standalone Temu revenue figure in the cited consolidated revenue table. Do not divide or allocate group revenue between Pinduoduo and Temu without a separately disclosed basis. Whaleco Technology Limited's Irish company revenue is a distinct legal-entity figure and must not be conflated with group revenue.
+
+The 20-F's regulatory narrative was prepared before the Commission's 28 May 2026 Article 34 decision and the 17 November 2026 preliminary Article 35 findings. It discusses the earlier 2025 preliminary Article 34 findings and ongoing matters as described at the filing date. It is useful for understanding the group's own historical risk disclosures, but it is not a current statement of the Commission's later enforcement status. The later Commission records remain the controlling sources for those developments.
+
+## 4. Consolidated corporate findings after this review
+
+- Whaleco Technology Limited's 2025 accounts now provide direct company-level disclosure that it supplied transaction-related services through Temu and corporate support services to affiliates.
+- The Irish company's $3.465bn service revenue is not a standalone Temu GMV figure, and the accounts do not split revenue between transaction-related and corporate-support services.
+- PDD Holdings' $61.753bn 2025 revenue is consolidated group revenue covering its wider platform businesses; it is not Temu-only revenue.
+- The Irish entity's $1bn capital contribution, large intra-group receivables/payables, cash-pooling balances, investment additions and provision require contextual explanation, but do not by themselves establish wrongdoing.
+- Temu Payments UK Limited's filing-history label (“accounts for a dormant company”) conflicts with the financial activity shown in its filed statement of financial position and changes in equity. The discrepancy should be put to the company and, if appropriate, Companies House.
+- The company accounts and group annual report have not been independently audited by this investigation. The statutory auditors' opinions are reported as they appear in the documents and do not certify marketplace conduct or compliance.
+
