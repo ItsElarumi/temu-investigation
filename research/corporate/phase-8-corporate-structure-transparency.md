@@ -32,7 +32,7 @@ The European Commission's current DSA supervision register identifies Whaleco Te
 
 Companies House records **Whaleco UK Limited**, company number **14476358**, as an active private limited company incorporated on 10 November 2022, with a registered office at 5 Churchill Place, 10th Floor, London E14 5HU. Its public persons-with-significant-control record identifies **PDD Holdings Inc.** as the relevant controlling legal entity.
 
-Whaleco UK Limited's filed 2024 strategic report describes its principal activity as providing corporate support services to other affiliates and identifies PDD Holdings Inc. as its ultimate parent. Its 2024 accounts report company-level figures; these are not Temu platform-wide or PDD group-wide figures. Companies House lists full accounts made up to 31 December 2025 as filed on 30 September 2026; those 2025 accounts should be read and compared before any current financial analysis is published.
+Whaleco UK Limited's filed 2024 strategic report describes its principal activity as providing corporate support services to other affiliates and identifies PDD Holdings Inc. as its ultimate parent. Its 2024 accounts report company-level figures; these are not Temu platform-wide or PDD group-wide figures. Companies House records full accounts made up to 31 December 2025, filed on 30 September 2026 (23 pages). The filing's existence and metadata are verified; detailed extraction, comparison with 2024 and related-party analysis remain outstanding before current financial analysis is published.
 
 ### 2.3 A related UK company exists, but its function must not be inferred from its name
 
@@ -82,7 +82,8 @@ PDD Holdings Inc.
 
 - PDD Holdings' 2025 Form 20-F is the principal group-level public filing reviewed. It explains that PDD Holdings Inc. is a Cayman Islands holding company and that its ADS holders own equity interests in that holding company, not direct equity interests in the Chinese VIE described in the filing.
 - The Form 20-F reports consolidated group results for PDD Holdings and describes both Pinduoduo and Temu. Group revenue must not be attributed to Temu alone.
-- Whaleco UK Limited's filed 2024 strategic report identifies its activity as corporate support services to affiliates and names PDD Holdings Inc. as ultimate parent. Companies House lists 2025 accounts as filed, but a detailed review of those accounts remains outstanding.
+- Whaleco UK Limited's filed 2024 strategic report identifies its activity as corporate support services to affiliates and names PDD Holdings Inc. as ultimate parent. Its 2025 full accounts were filed on 30 September 2026; detailed review remains outstanding.
+- Companies House records Temu Payments UK Limited's accounts for the year ended 31 December 2025 as dormant-company accounts, filed on 30 September 2026 (7 pages). This filing description should be reported as a company-register fact, not as proof of the entity's full operational role.
 - The Irish Whaleco Technology Limited 2025 financial statements are available through the UK Companies House overseas-company filing record. The filed notes identify Elementary Innovation Pte. Ltd. as immediate parent and PDD Holdings Inc. as ultimate controlling party. A detailed extraction of the Irish entity's financial figures and related-party disclosures remains outstanding.
 - The existence of a named director, registered office or corporate parent does not establish who made a particular product-safety, moderation, privacy or commercial decision. Those questions require role-specific records, policies, testimony or evidence of actual decision-making.
 
@@ -106,9 +107,9 @@ PDD Holdings Inc.
 
 ## 6. Outstanding verification
 
-1. Download and review Whaleco UK Limited's 2025 full accounts and compare them with the 2024 strategic report and accounts.
+1. Review the filed Whaleco UK Limited 2025 full accounts (filed 30 September 2026; 23 pages), compare them with the 2024 strategic report and accounts, and extract any related-party disclosures with page references.
 2. Download and review Whaleco Technology Limited's 2025 Irish financial statements, including related-party transactions, immediate parent and ultimate controlling party notes.
-3. Review Temu Payments UK Limited's latest accounts, confirmation statements, charges and any relevant regulatory-register entries. Do not infer regulated payment activity from the company name.
+3. Review Temu Payments UK Limited's 2025 dormant-company accounts (filed 30 September 2026; 7 pages), latest confirmation statement, charges and any relevant regulatory-register entries. Do not infer regulated payment activity from the company name.
 4. Obtain current company-controlled copies of the UK Terms of Use and Privacy Policy and archive them with retrieval timestamps and SHA-256 hashes.
 5. Compare PDD Holdings' 2025 Form 20-F entity chart with later filings and corporate-register updates before publication.
 6. Send a right-of-reply request asking Temu/PDD to explain the respective roles of Whaleco UK Limited, Whaleco Technology Limited and Temu Payments UK Limited in UK contracting, payments, customer service, data control, seller relationships and regulatory engagement.
@@ -148,3 +149,10 @@ See the central evidence register for records TEMU-CORP-001 through TEMU-CORP-01
 These are the department's evidence-register records. The register mapping does not replace review of the complete underlying company filings.
 
 This mapping identifies the department's source records; it is not a substitute for claim-level citation, checking the cited document itself, or recording page/paragraph references in the final publication.
+
+
+## Companies House filing update — 8 December 2026
+
+Companies House filing history confirms that Whaleco UK Limited (company number 14476358) filed full accounts made up to 31 December 2025 on 30 September 2026. The filing is a 23-page PDF. The current register page identifies the last accounts as made up to 31 December 2025. This confirms filing availability, not completion of the financial analysis in this review. Source: https://find-and-update.company-information.service.gov.uk/company/14476358/filing-history.
+
+Companies House also records that Temu Payments UK Limited (company number 14476643) filed accounts described as accounts for a dormant company made up to 31 December 2025 on 30 September 2026; the filing is seven pages. This is a register description and does not independently establish every aspect of the company's activity or role. Source: https://find-and-update.company-information.service.gov.uk/company/14476643/filing-history.
