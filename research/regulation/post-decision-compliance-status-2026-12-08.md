@@ -64,9 +64,13 @@ The notice sets out seven pleas in law. Among the arguments attributed to PDD Ho
 
 ### T-536/26 — Whaleco Technology v Commission
 
-The Publications Office of the European Union records a separate action, **T-536/26, Whaleco Technology v Commission**, brought on **12 August 2026** and published on **3 November 2026**. Its publication metadata identifies the General Court as corporate author and records CELEX 62026TN0536 / Official Journal identifier C/2026/5510.
+The Publications Office of the European Union's official publication record identifies a separate action, **T-536/26, Whaleco Technology v Commission**, brought on **12 August 2026** and published on **3 November 2026**. The record identifies the General Court as corporate author and gives CELEX **62026TN0536**, ELI **C/2026/5510/oj**, and Official Journal identifier **C_202605510**.
 
-This establishes that Whaleco Technology also brought a separate challenge. The full pleading should be reviewed before describing its individual grounds in detail. Do not assume that its grounds are identical to PDD Holdings' grounds.
+The official publication record verifies the existence, parties, case number and publication date of the separate challenge. However, the full notice text was not retrievable in this research capture: the EUR-Lex endpoint presented an automated-access verification page, and a separate content retrieval attempt was blocked. The official Publications Office record exposed publication metadata but not the detailed pleas in law.
+
+A specialist legal-news report summarises the two challenges together, saying both contested the attribution of liability to PDD, the Commission's interpretation of the risk-assessment obligations and the amount of the fine. That is a combined secondary summary, not a substitute for the individual T-536/26 notice. It must not be used to attribute each detailed plea to Whaleco without checking the primary notice.
+
+**Editorial conclusion:** the existence of Whaleco's separate challenge is verified. Its exact requested relief and individual pleas remain **NOT INDEPENDENTLY TRANSCRIBED / VERIFIED IN THIS REVIEW**. Do not copy the seven pleas from T-535/26 into the T-536/26 account or assume that the pleadings are identical. Preserve the official publication record and obtain the full T-536/26 notice text for a later claim-by-claim comparison.
 
 ### Litigation status
 
