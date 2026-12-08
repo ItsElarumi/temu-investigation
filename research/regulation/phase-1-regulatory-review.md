@@ -1,0 +1,123 @@
+# Phase 1 regulatory evidence review
+
+**Project:** Beyond the Bargain: The Temu Investigation  
+**Research department:** Regulatory scrutiny  
+**Review date:** 8 December 2026  
+**Status:** Initial primary-source review; not a final legal assessment
+
+## Editorial note
+
+This document records what the cited regulators have publicly stated. It does not treat allegations, preliminary findings, final decisions, remedial commitments, and implementation evidence as interchangeable. The company should be offered a fair opportunity to respond before publication.
+
+## Findings recorded from primary sources
+
+### REG-001 — European Commission decision and €200 million fine
+
+- **Publisher:** European Commission
+- **Publication date:** 28 May 2026
+- **Jurisdiction:** European Union
+- **Source:** https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act
+- **Status:** Commission decision announced as a fine; underlying decision PDF and subsequent appeal/court status still need to be archived and checked.
+
+The Commission announced a €200 million fine under the Digital Services Act. It said Temu had failed to diligently identify, analyse and assess systemic risks associated with illegal products on its platform and resulting consumer harm in the EU. The Commission described shortcomings in Temu's 2024 risk assessment, including its reliance on general e-commerce risk information rather than sufficiently service-specific evidence, its assessment of how often users might encounter illegal products, and its consideration of how recommender systems and influencer promotion could amplify risks.
+
+The Commission also described evidence from its mystery-shopping exercise concerning selected chargers and baby toys. The report must not turn those selected test results into a claim about every product on Temu or every product category.
+
+**Accurate formulation:** “On 28 May 2026, the European Commission announced a €200 million DSA fine, saying Temu had failed to conduct an adequate assessment of systemic risks relating to illegal products.”
+
+**Do not say:** “The Commission proved that all Temu products are unsafe.” The source does not support that statement.
+
+### REG-002 — Preliminary findings on risk-mitigation measures
+
+- **Publisher:** European Commission
+- **Publication date:** 17 November 2026
+- **Jurisdiction:** European Union
+- **Source:** https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal
+- **Status:** Preliminary findings; not a final decision.
+
+The Commission preliminarily found that Temu's measures to mitigate the risk of illegal products were not reasonable, proportionate and effective as required by the DSA. The Commission's announcement identifies three broad areas:
+
+1. Product-compliance controls: the Commission said test reports were required for only a small share of products and were often not checked; it also raised concerns about the prioritisation and follow-up of physical checks.
+2. Content moderation: the Commission said moderation relied too heavily on listing information and platform terms rather than sufficiently addressing product safety risks.
+3. Trader sanctions: the Commission said sanctions were fragmented around individual stores rather than effectively targeting the trader operating multiple stores.
+
+These are the Commission's preliminary views. Its announcement states that Temu may examine the investigation file and respond in writing, and that the European Board for Digital Services will be consulted. The project must preserve that procedural qualification in every public summary.
+
+**Accurate formulation:** “The Commission announced preliminary findings on 17 November 2026 alleging shortcomings in Temu's product controls, content moderation and trader-sanction systems.”
+
+**Do not say:** “Temu was finally found in breach of Article 35” unless a later final decision confirms that outcome.
+
+### REG-003 — Acceptance of Temu's action plan
+
+- **Publisher:** European Commission
+- **Publication date:** 26 October 2026
+- **Jurisdiction:** European Union
+- **Source:** https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act
+- **Status:** Action plan accepted; implementation and effectiveness require separate verification.
+
+The Commission said it had accepted Temu's action plan to address the risk-assessment breach underlying the May 2026 decision. The announced plan included a platform-specific risk analysis, metrics to assess mitigation effectiveness, analysis of content-moderation limitations, and consideration of whether recommender systems could amplify illegal goods. The Commission stated that Temu had four months to conduct an interim risk assessment covering a six-month period ending 30 November 2026.
+
+Acceptance of an action plan is not proof that the measures were fully implemented, independently validated, or effective. Obtain the plan itself and later implementation/audit records before making those claims.
+
+**Accurate formulation:** “The Commission accepted an action plan from Temu in October 2026 to address the risk-assessment breach; the plan's implementation and effectiveness are separate questions.”
+
+### REG-004 — European Commission enforcement chronology and Temu's VLOP status
+
+- **Publisher:** European Commission
+- **Page last updated:** 3 December 2026
+- **Source:** https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses
+
+The Commission's supervision page identifies Temu as a Very Large Online Platform under the DSA, lists Whaleco Technology Limited as its main establishment in the EU, and identifies Ireland as its Digital Services Coordinator. The page records the following enforcement chronology: designation in May 2024; requests for information in June and October 2024; opening of proceedings in October 2024; preliminary findings in July 2025; the €200 million fine in May 2026; acceptance of an action plan in October 2026; and further preliminary findings in November 2026.
+
+This page is a useful chronology and cross-reference, not a substitute for the underlying decisions and press releases. The listed average monthly active-user figure should be recorded with its source context and measurement period if used.
+
+**Source:** https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses
+
+### ADV-001 — UK Advertising Standards Authority ruling
+
+- **Publisher:** Advertising Standards Authority
+- **Publication date:** 18 February 2026
+- **Jurisdiction:** United Kingdom
+- **Source:** https://www.asa.org.uk/rulings/whaleco-uk-ltd-a25-1309492-whaleco-uk-ltd.html
+- **Complaint reference:** A25-1309492
+- **Status:** Upheld.
+
+The ASA upheld a complaint concerning two paid-for Facebook advertisements for Temu. The ads promoted a £100 PayPal reward. The ASA concluded that the overall impression suggested consumers would receive the reward immediately after downloading the app, whereas the promotion required qualifying purchases and accumulation of points/coins before the reward could be claimed. The ASA also found that the ads gave an inaccurate impression of who was eligible. It ruled that the ads breached CAP Code rules 3.1, 3.9 and 3.10 and directed that the ads must not appear again in the forms complained of.
+
+Temu's response is part of the ruling and must be represented fairly: Temu said the promotion was conditional, said the ads contained qualifications, stated that it had removed the ads, and described changes intended to make key conditions clearer.
+
+**Accurate formulation:** “The ASA upheld a complaint about two specific Temu Facebook ads, finding that their overall impression was misleading about the £100 reward's conditions and eligibility.”
+
+**Do not say:** “The ASA ruled that all Temu advertising is misleading.” The ruling concerns two identified ads.
+
+## Source hierarchy and outstanding verification
+
+1. Obtain and preserve the underlying Commission decision PDF associated with the May 2026 fine.
+2. Obtain the full November 2026 Commission press release and any accessible investigation or procedural documents.
+3. Obtain Temu's submitted action plan, not just the Commission's summary of it.
+4. Check for Commission updates after 30 November 2026, including implementation reporting and any independent audit.
+5. Check for any appeal, court challenge, payment status, amendment, or later decision relating to the May 2026 fine.
+6. Archive the ASA ruling and any publicly available copies of the two ads; do not recreate missing ad footage or imply that a reconstructed example is original evidence.
+7. Seek Temu's response to the specific findings and questions before publication.
+
+## Limitations
+
+- This is a first-pass review of regulator-published pages and announcements, not a full review of the underlying case files.
+- Press releases summarise regulator positions and do not contain every item of evidence.
+- Preliminary findings are not final adjudications.
+- The May 2026 fine and November 2026 preliminary findings concern distinct DSA obligations and must not be conflated.
+- The ASA ruling is limited to two advertisements and their promotion terms.
+- No claim is made here about the prevalence of unsafe products across the entire marketplace.
+- No independent product testing was conducted for this phase.
+
+## Documentary use
+
+The strongest narrative sequence is procedural rather than sensational: designation as a VLOP; the 2024 investigation; the 2025 preliminary risk-assessment findings; the May 2026 fine; the October 2026 action plan; and the November 2026 preliminary findings on mitigation measures. Display dates and procedural labels on screen. Include the company's response and the unresolved implementation questions.
+
+## Citation-ready source list
+
+- European Commission, “Commission fines Temu €200 million for breaching the Digital Services Act,” 28 May 2026: https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act
+- European Commission, “Commission accepts Temu's action plan to remedy the breach of the Digital Services Act,” 26 October 2026: https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act
+- European Commission, “Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products,” 17 November 2026: https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal
+- European Commission, “Supervision of the designated very large online platforms and search engines under DSA,” updated 3 December 2026: https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses
+- Advertising Standards Authority, “ASA Ruling on Whaleco UK Ltd t/a Temu,” 18 February 2026: https://www.asa.org.uk/rulings/whaleco-uk-ltd-a25-1309492-whaleco-uk-ltd.html
