@@ -3,7 +3,7 @@
 **Project:** Beyond the Bargain: The Temu Investigation  
 **Capture date:** 8 December 2026  
 **Scope:** Highest-priority EU DSA and UK product-safety / advertising records  
-**Status:** Full browser review of the ASA ruling and three OPSS report PDFs, plus Commission press-release/register review. Three OPSS PDF files have now been downloaded locally, inspected and hashed; they are recorded as `ARCHIVED_UNVERIFIED` in the manifest. They are not yet committed to the public repository.
+**Current status (reconciled 8 December 2026):** The three OPSS PDFs are recorded as `ARCHIVED_VERIFIED` in the manifest within the limited scope of exact-byte matches against their official GOV.UK asset endpoints. The Commission decision PDF and the two official English General Court notices have also been retrieved and identity-checked locally. All captured PDFs remain local-only and are not committed to the public repository. Earlier capture entries below are retained as historical provenance and are superseded where later verification updates say so.
 
 ## Capture results
 
@@ -14,14 +14,14 @@
 | TEMU-REG-003 | [European Commission action-plan announcement](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act) reviewed from official Commission search extract; direct page open failed | Five measures; four months to conduct an interim risk assessment covering six months ending 30 November 2026, to ensure implementation of the measures | METADATA_ONLY |
 | TEMU-REG-004 | [European Commission DSA supervision register](https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses) opened | Page update date lines 38–40; Temu entry lines 605–631 | METADATA_ONLY |
 | TEMU-REG-005 | Same official DSA supervision register as TEMU-REG-004 | Page update date lines 38–40; Temu entry lines 605–631 | METADATA_ONLY |
-| TEMU-UKPS-001 | [OPSS portable heater recall](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-portable-electric-space-heater-sold-via-temu-2402-0315) and linked official PDF downloaded and inspected | HTML lines 52–108; local PDF page 1 | ARCHIVED_UNVERIFIED |
-| TEMU-UKPS-002 | [OPSS wireless microphone recall](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-wireless-microphone-hifi-speaker-sold-via-temu-2404-0005) and linked official PDF downloaded and inspected | Local PDF page 1; GOV.UK page metadata | ARCHIVED_UNVERIFIED |
-| TEMU-UKPS-003 | [OPSS magnetic water-balloon recall](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-cute-pet-series-5-pcs-magnetic-silicone-reusable-water-balloons-sold-via-temu-2412-0015) and linked official PDF downloaded and inspected | HTML lines 52–110; local PDF page 1 | ARCHIVED_UNVERIFIED |
+| TEMU-UKPS-001 | [OPSS portable heater recall](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-portable-electric-space-heater-sold-via-temu-2402-0315) and linked official PDF downloaded, inspected and byte-compared with current official asset | HTML lines 52–108; local PDF page 1 | ARCHIVED_VERIFIED (endpoint byte match) |
+| TEMU-UKPS-002 | [OPSS wireless microphone recall](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-wireless-microphone-hifi-speaker-sold-via-temu-2404-0005) and linked official PDF downloaded, inspected and byte-compared with current official asset | Local PDF page 1; GOV.UK page metadata | ARCHIVED_VERIFIED (endpoint byte match) |
+| TEMU-UKPS-003 | [OPSS magnetic water-balloon recall](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-cute-pet-series-5-pcs-magnetic-silicone-reusable-water-balloons-sold-via-temu-2412-0015) and linked official PDF downloaded, inspected and byte-compared with current official asset | HTML lines 52–110; local PDF page 1 | ARCHIVED_VERIFIED (endpoint byte match) |
 | TEMU-ADV-001 | [ASA ruling on Whaleco UK Ltd t/a Temu](https://www.asa.org.uk/rulings/whaleco-uk-ltd-a25-1309492-whaleco-uk-ltd.html) opened and full assessment reviewed | Lines 125–165: ad descriptions, Temu response, complete assessment and action; lines 186–190 complaint metadata | METADATA_ONLY |
 
 ## Linked OPSS report PDFs identified
 
-The official GOV.UK recall pages link to these one-page reports. On 8 December 2026, all three PDFs were downloaded locally into `evidence/source-archive/originals-2026-12-08/`. `pdfinfo` recognised each as a one-page A4 PDF and `pdftotext` extracted the expected recall identifiers and content. SHA-256 values were calculated locally with `sha256sum`. The files are currently local working-archive files and have not been committed to the public GitHub repository. The manifest records them as `ARCHIVED_UNVERIFIED`, not `ARCHIVED_VERIFIED`, because independent recomputation from the final preserved/committed copies and source/version authentication remain outstanding.
+The official GOV.UK recall pages link to these one-page reports. On 8 December 2026, all three PDFs were downloaded locally into `evidence/source-archive/originals-2026-12-08/`. `pdfinfo` recognised each as a one-page A4 PDF and `pdftotext` extracted the expected recall identifiers and content. SHA-256 values were calculated locally with `sha256sum`. The files are currently local working-archive files and have not been committed to the public GitHub repository. At this initial capture stage, the manifest recorded them as `ARCHIVED_UNVERIFIED`. This historical status was superseded after later hash recomputation and exact-byte comparison against the official asset endpoints, as documented below.
 
 - TEMU-UKPS-001: [OPSS product report PDF](https://assets.publishing.service.gov.uk/media/65e75b95ce8540001c12c415/2402-0315-product-recall-portable-space-heater__1_.pdf) — local file `originals-2026-12-08/heater.pdf`; SHA-256 `9952c8a2558e13bc4d1112fdec1e4400f6dea851c60960319ed655de331bd4e2`
 - TEMU-UKPS-002: [OPSS product report PDF](https://assets.publishing.service.gov.uk/media/6610232dc4c84d00113469ff/2404-0005-product-recall-wireless-microphone.pdf) — local file `originals-2026-12-08/microphone.pdf`; SHA-256 `a68b5ce6643604750479164cfcf89424195fe3d5312887bb0bbdc5720ce8fe66`
@@ -44,7 +44,7 @@ The official GOV.UK recall pages link to these one-page reports. On 8 December 2
 5. Store preserved files under `evidence/source-archive/<evidence-id>/`, then update the manifest with archive path, hash, version and exact page references.
 6. Independently recompute each hash after files are committed. Only then consider `ARCHIVED_VERIFIED`.
 
-**No source in this log is marked ARCHIVED_VERIFIED.**
+**Historical note:** At the initial capture stage, no source in this log had yet reached `ARCHIVED_VERIFIED`. That statement is superseded by the later OPSS exact-byte comparison and Commission/court document capture updates below.
 
 
 ## Substantive review notes added on 8 December 2026
@@ -59,11 +59,11 @@ The ASA upheld the complaint about two particular paid Facebook ads. It found th
 
 ### OPSS product-report PDFs
 
-The three official one-page PDFs were downloaded locally on 8 December 2026. `pdfinfo` identified each as a one-page A4 PDF, and `pdftotext` extracted the matching OPSS case identifiers and recall content. SHA-256 values were calculated with `sha256sum` and entered in the manifest. The files remain `ARCHIVED_UNVERIFIED`: the hashes have not yet been independently recomputed from final repository-preserved copies, and the public GitHub repository does not yet contain the binary files. The notices also record corrective actions, including recalls and/or listing removal; those actions must remain part of any account.
+Historical note from the initial capture stage: the three PDFs had been downloaded and hashed, but the later endpoint byte comparison had not yet been performed. The provisional `ARCHIVED_UNVERIFIED` status was superseded by the exact-byte comparison recorded in the verification update below. The notices also record corrective actions, including recalls and/or listing removal; those actions must remain part of any account.
 
 ### Commission fine decision PDF
 
-The Commission's VLOP supervision register links a full decision PDF for the 28 May 2026 fine. The link was identified but the PDF could not be retrieved through this capture session. The public press release was reviewed, but the operative provisions, appeal/court status and full decision reasoning remain outstanding. Do not describe the underlying decision as fully archived or fully reviewed.
+Historical note from the initial capture stage: the Commission decision PDF had not yet been retrieved. This was superseded by the later local capture and identity checks documented below. The preserved version is information-only and redacted in part; its local capture does not replace review of subsequent court or regulatory developments.
 
 
 ## Browser extraction provenance
@@ -89,7 +89,7 @@ On 8 December 2026, the three OPSS PDFs were retained in the investigator's loca
 
 The investigator subsequently checked that each file begins with the PDF signature `%PDF-`, independently recomputed all three SHA-256 values, and ran `sha256sum -c SHA256SUMS`. The command output reported `OK` for heater.pdf, microphone.pdf and magnetic-balloons.pdf. Each recomputed digest matched the manifest.
 
-This closes the local checksum-recomputation task. It does not establish publisher authenticity or version identity. The three manifest records therefore remain `ARCHIVED_UNVERIFIED` pending comparison against the official publisher copies and claim-level review. The local command output is investigator-reported, not independently reproduced by this report.
+This closes the local checksum-recomputation task. It does not establish publisher authenticity or version identity. The three manifest records were initially `ARCHIVED_UNVERIFIED`; that status was superseded after the exact-byte comparison with the official asset endpoints documented below. Claim-level review remains a separate task. The local command output is investigator-reported, not independently reproduced by this report.
 
 ## Verification update — OPSS byte comparison and Commission decision capture
 
@@ -117,10 +117,19 @@ The official Commission DSA supervision register's document link was retrieved a
 
 The decision's own opening notice says the text is made available for information purposes and parts have been edited to protect confidential information. Its operative provisions include a finding under DSA Article 34(1) and (2), a €200 million fine imposed jointly and severally on Whaleco Technology Limited and PDD Holdings Inc., and directions concerning ending the infringement and an action plan. The document is not a finding that every product on Temu is illegal or unsafe. Appeal/court status and subsequent compliance developments require separate research.
 
-The local Commission PDF has been downloaded and hashed, but no second independent byte-for-byte download comparison has yet been performed. The manifest records the source and local hash; do not describe this as a second-copy byte comparison.
+A second download from the same official Commission Newsroom endpoint was compared with the preserved local Commission PDF and returned an exact byte match. This is a same-endpoint repeat retrieval, not independent publisher corroboration or digital-signature authentication. The manifest records the source and local hash; do not describe this as a second-copy byte comparison.
 
 ### Preservation location
 
 The OPSS originals, the Commission decision PDF and the local `SHA256SUMS` remain in the local Termux archive and are not committed as binary files to the public repository. The separate OPSS comparison downloads are retained under `evidence/source-archive/verification-downloads-2026-12-08/` for auditability. The public manifest and inventory contain the identifiers, paths and hashes.
 
 
+
+
+## Current authoritative preservation status — reconciliation note
+
+This note supersedes earlier provisional status descriptions in the chronological log. TEMU-UKPS-001, TEMU-UKPS-002 and TEMU-UKPS-003 are `ARCHIVED_VERIFIED` because the preserved PDFs were byte-compared with fresh downloads from the corresponding official GOV.UK asset endpoints and returned `EXACT MATCH`. This is limited endpoint-byte verification; it does not establish marketplace-wide prevalence or a wider product-safety finding.
+
+The Commission decision PDF `C(2026) 3646 final` was retrieved from the official Commission Newsroom document endpoint, identity-checked, and hashed as `37e964642d9ce1865e85ccc027beb51358fb7c37971aa881ff5fe978102cf2da`. A second retrieval from that same endpoint returned an exact byte match. This is not independent publisher corroboration. The Commission's opening notice says the published version is information-only and portions are edited to protect confidential information.
+
+The official English notices for T-535/26 and T-536/26 were retrieved from the Publications Office, identity-checked and preserved locally. Their hashes are listed in `local-archive-inventory-2026-12-08.md` and the central manifest as TEMU-REG-006 and TEMU-REG-007. Their pleadings are applicant allegations, not judicial findings. All PDFs and retrieval logs remain local-only.

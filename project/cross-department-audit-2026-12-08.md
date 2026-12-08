@@ -7,7 +7,7 @@
 
 ## 1. Executive result
 
-Eight department desk reviews are present in the repository. The central evidence register contains 57 data records and has a consistent 16-column CSV structure. One duplicate evidence ID was found and corrected. The audit also identified stale project-status wording, inconsistent report-to-register evidence-ID references, an unsent right-of-reply draft, and several material verification tasks that remain open.
+Eight department desk reviews are present in the repository. The central evidence register contains 60 data records and has a consistent 16-column CSV structure. The archive manifest contains 60 data records and has a consistent 18-column structure; a quote-aware parse found no malformed rows or duplicate IDs, and the two registers have matching ID sets. One duplicate evidence ID was found and corrected. The audit also identified stale project-status wording, inconsistent report-to-register evidence-ID references, an unsent right-of-reply draft, and several material verification tasks that remain open.
 
 **Publication decision: NOT READY.** No report or documentary release should be treated as approved by this audit.
 
@@ -16,7 +16,9 @@ Eight department desk reviews are present in the repository. The central evidenc
 | Check | Result | Notes |
 |---|---|---|
 | Eight department review files | Pass | Regulation, product safety, privacy, supply chain/labour, advertising, consumer rights, environment and corporate structure are present. |
-| Evidence-register structure | Pass | 16 header columns; 57 data records; all parsed rows have 16 fields. |
+| Evidence-register structure | Pass | 16 header columns; 60 data records; all parsed rows have 16 fields. |
+| Archive-manifest structure | Pass | 18 header columns; 60 data records; all parsed rows have 18 fields. |
+| Register ID reconciliation | Pass | Both registers contain the same 60 unique evidence IDs. |
 | Duplicate evidence IDs | Corrected | TEMU-PRI-001 appeared twice. The initial URL-less lead is now TEMU-PRI-007, explicitly superseded; the verified policy record remains TEMU-PRI-001. |
 | Core source metadata | Partial | The superseded TEMU-PRI-007 intentionally has no URL and must not be cited. Other rows still require source-by-source verification and archiving. |
 | Report-to-register ID crosswalk | Needs work | Some reports use short labels such as REG-001, UKPS-001 and CORP-001, while the register uses full IDs such as TEMU-REG-001. Several reports do not visibly cite evidence IDs in their text. |
@@ -33,7 +35,7 @@ The original register contained two records named TEMU-PRI-001:
 
 The initial lead has been retained as TEMU-PRI-007 for provenance and marked superseded. It must not be used as evidence. The verified record remains TEMU-PRI-001.
 
-The CSV was checked with a quote-aware parser. All 57 data rows have the expected 16 columns. No malformed-width rows were found.
+The evidence register and archive manifest were checked with quote-aware CSV parsing. The evidence register has 60 data rows with 16 fields each; the manifest has 60 data rows with 18 fields each. No malformed-width rows or duplicate IDs were found, and the two ID sets match.
 
 ## 4. Cross-department findings and remaining limits
 
@@ -41,7 +43,7 @@ The CSV was checked with a quote-aware parser. All 57 data rows have the expecte
 
 The Commission's latest reviewed supervision page still lists the sequence of Temu DSA actions through the 17 November 2026 preliminary findings. Those November findings concern Article 35 risk-mitigation measures and remain preliminary; they are distinct from the May 2026 €200 million decision concerning the risk-assessment obligation.
 
-The Commission's 26 October 2026 action-plan announcement says Temu had four months to conduct an interim risk assessment covering a six-month period ending 30 November 2026, to ensure implementation of the action-plan measures. The announcement reviewed does not establish a four-month implementation deadline. The investigation has not verified whether the interim assessment was submitted or what implementation progress has been made. This is an outstanding verification request, not evidence of failure.
+The Commission's two 26 October 2026 publications phrase the four-month period differently: the press release says four months to conduct an interim risk assessment, while the accompanying news article says four months to implement the action plan. Both describe an assessment period ending 30 November 2026. That date is not unambiguously stated to be a submission deadline. Submission and implementation status remain unverified; absence of a located public update is not evidence of failure.
 
 The CPC Network accepted Temu's consumer-protection commitments on 26 November 2026. The commitments are described as applying to EU/EEA versions. Do not automatically present them as UK legal obligations or as proof that implementation has been completed.
 
@@ -90,7 +92,7 @@ The following remain blockers:
 - Material source files and historical versions have not all been archived and hashed.
 - The post-30 November 2026 DSA action-plan milestone has not been verified.
 - The third-party-hosted Modern Slavery Statement has not been authenticated against the company original.
-- The relevant 2025 corporate accounts and related-party disclosures have not all been analysed.
+- Companies House filing availability is confirmed for Whaleco UK Limited's 2025 full accounts (filed 30 September 2026; 23 pages) and Temu Payments UK Limited's 2025 dormant-company accounts (filed 30 September 2026; 7 pages). Detailed financial and related-party analysis remains outstanding.
 - No final independent fact-check, legal review, privacy review or documentary source-to-scene review has been completed.
 
 ## 7. Audit conclusion
@@ -110,3 +112,12 @@ The next stage should be evidence reconciliation and primary-source verification
 ## 7. Correction note — DSA action-plan timing
 
 A previous version of this audit incorrectly described the Commission's four-month period as a deadline to implement the action plan and additionally attributed a later audit-report deadline to the 26 October announcement. The official Commission page reviewed states that Temu had four months to conduct an interim risk assessment covering a six-month period ending 30 November 2026, to ensure implementation of the action-plan measures. The page does not establish that four months was the implementation deadline. The previous wording is superseded and must not be repeated. The investigation has not verified whether the interim assessment was submitted or the implementation status.
+
+
+## 9. Reconciliation update — 8 December 2026
+
+The public repository's current evidence register and source-archive manifest each contain 60 records. Their 60 unique evidence IDs match exactly. The archive manifest has 18 columns; the evidence register has 16. TEMU-REG-006 and TEMU-REG-007 are the official English Official Journal notices for T-535/26 and T-536/26 respectively. The detailed T-536/26 comparison is now based on the official English notice, not the earlier Polish-language reproduction.
+
+The local archive inventory and capture log have been reconciled to the later verification records: the three OPSS PDFs were byte-compared with the official asset endpoints and are marked ARCHIVED_VERIFIED within that limited scope; the Commission decision PDF has a second download from the same official Newsroom endpoint with an exact byte match. A same-endpoint repeat download is not independent publisher corroboration. The PDFs remain local-only and are not included in the public repository.
+
+The public-repository consistency fixes do not complete the investigation. Claim-level source pinning, full review of the newly located company accounts, right of reply, final report, documentary script, legal/privacy review and independent editorial review remain outstanding. Publication status remains NOT READY.

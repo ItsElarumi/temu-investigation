@@ -7,7 +7,7 @@ This index maps each department review to its central evidence-register records.
 
 | Department review | Central evidence-register IDs |
 |---|---|
-| Regulation | TEMU-REG-001–005; TEMU-ADV-001 |
+| Regulation | TEMU-REG-001–007; TEMU-ADV-001 |
 | UK product safety | TEMU-UKPS-001–006 |
 | Privacy and data protection | TEMU-PRI-001–006; TEMU-PRI-007 (superseded; provenance only) |
 | Supply chain and labour | TEMU-SC-001–007 |
@@ -22,5 +22,8 @@ This index maps each department review to its central evidence-register records.
 - A cross-reference does not establish that every sentence in a report is supported by every ID listed for that report.
 - Before publication, each material factual claim must be linked to the specific record and to a page, paragraph, table, decision section or timestamp in the underlying source.
 - The superseded record TEMU-PRI-007 is retained only for provenance. It has no source URL and must not be cited as evidence.
-- The new record TEMU-REG-005 captures the European Commission DSA supervision register as updated on 3 December 2026. It is a dated public-register snapshot, not proof about non-public communications.
+- TEMU-REG-005 captures the European Commission DSA supervision register as updated on 3 December 2026. It is a dated public-register snapshot, not proof about non-public communications.
+- TEMU-REG-006 is the official English Official Journal notice for T-535/26 (PDD Holdings v Commission; OJ C/2026/5509).
+- TEMU-REG-007 is the official English Official Journal notice for T-536/26 (Whaleco Technology v Commission; OJ C/2026/5510).
+- Both litigation records describe applicants' pleaded allegations, not judicial findings.
 - The source archive and claim-level source pinning remain outstanding.
