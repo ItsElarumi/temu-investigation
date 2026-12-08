@@ -144,7 +144,9 @@ The action-plan timing is corrected here: the Commission's 26 October announceme
 
 ### Post-decision compliance and litigation status — 8 December 2026
 
-A separate follow-up record has been added at `research/regulation/post-decision-compliance-status-2026-12-08.md`. It reviews the operative Articles 1–6 of Commission Decision C(2026) 3646 final, the Commission's 26 October 2026 action-plan acceptance, the separate 17 November 2026 preliminary Article 35 findings, and the subsequent court challenges.
+A separate follow-up record has been added at `research/regulation/post-decision-compliance-status-2026-12-08.md
+- Detailed side-by-side litigation comparison: `research/regulation/t535-t536-litigation-comparison-2026-12-08.md` (T-536 detailed grounds provisional pending official English-text verification).
+`. It reviews the operative Articles 1–6 of Commission Decision C(2026) 3646 final, the Commission's 26 October 2026 action-plan acceptance, the separate 17 November 2026 preliminary Article 35 findings, and the subsequent court challenges.
 
 **Appeal-status correction:** official EU court / Official Journal records establish two separate actions brought on 12 August 2026 and published on 3 November 2026: T-535/26, PDD Holdings v Commission (CELEX 62026TN0535; OJ C/2026/5509), and T-536/26, Whaleco Technology v Commission (CELEX 62026TN0536; OJ C/2026/5510). The previous outstanding item asking whether any appeal existed is superseded. The existence of both actions is verified; their outcomes and later procedural status were not established in the 8 December review.
 
