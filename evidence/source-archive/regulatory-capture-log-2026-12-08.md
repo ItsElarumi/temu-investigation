@@ -11,7 +11,7 @@
 |---|---|---|---|
 | TEMU-REG-001 | [European Commission €200m DSA fine announcement](https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act) opened | HTML lines 3–18; Commission page states publication 28 May 2026 and last update 3 June 2026 | METADATA_ONLY |
 | TEMU-REG-002 | [European Commission preliminary findings announcement](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal) and official press-release PDF IP/26/2463 reviewed from official search extracts | Official PDF extract, pages 1–2; direct HTML open failed | METADATA_ONLY |
-| TEMU-REG-003 | [European Commission action-plan announcement](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act) reviewed from official Commission search extract; direct page open failed | Five measures; four-month implementation period; interim assessment period ending 30 November 2026; external audit and report timing | METADATA_ONLY |
+| TEMU-REG-003 | [European Commission action-plan announcement](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act) reviewed from official Commission search extract; direct page open failed | Five measures; four months to conduct an interim risk assessment covering six months ending 30 November 2026, to ensure implementation of the measures | METADATA_ONLY |
 | TEMU-REG-004 | [European Commission DSA supervision register](https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses) opened | Page update date lines 38–40; Temu entry lines 605–631 | METADATA_ONLY |
 | TEMU-REG-005 | Same official DSA supervision register as TEMU-REG-004 | Page update date lines 38–40; Temu entry lines 605–631 | METADATA_ONLY |
 | TEMU-UKPS-001 | [OPSS portable heater recall](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-portable-electric-space-heater-sold-via-temu-2402-0315) and linked official PDF opened | HTML lines 52–108; PDF lines 0–21 | METADATA_ONLY |
@@ -51,7 +51,7 @@ The official GOV.UK recall pages link to these one-page reports. All three PDFs 
 
 ### Commission action-plan timing correction
 
-The Commission's 26 October 2026 announcement distinguishes three time elements: Temu has four months to implement the action plan; the interim risk assessment covers a six-month period ending 30 November 2026; and an external independent audit report is to be submitted within four months after implementation. As at 8 December 2026, the four-month implementation period had not yet elapsed. The end of the assessment period is not proof that implementation or the audit was complete. The earlier audit wording that said the implementation milestone had passed is corrected in the project audit and status files.
+The Commission's 26 October 2026 announcement says Temu had four months to conduct an interim risk assessment covering a six-month period ending 30 November 2026, to ensure implementation of the action-plan measures. The announcement does not establish that four months was an implementation deadline. As at 8 December 2026, the investigation has not verified whether the interim assessment was submitted or the status of implementation. Earlier wording in the project audit and status files that described a four-month implementation deadline has been corrected.
 
 ### ASA full assessment
 
@@ -64,3 +64,10 @@ The three official one-page PDFs were opened and reviewed. They support the matc
 ### Commission fine decision PDF
 
 The Commission's VLOP supervision register links a full decision PDF for the 28 May 2026 fine. The link was identified but the PDF could not be retrieved through this capture session. The public press release was reviewed, but the operative provisions, appeal/court status and full decision reasoning remain outstanding. Do not describe the underlying decision as fully archived or fully reviewed.
+
+
+## Browser extraction provenance
+
+On 8 December 2026, the official GOV.UK pages for the heater, wireless microphone and magnetic water-balloon recalls; the full ASA ruling; and the two European Commission announcements concerning the action plan and preliminary findings were fetched as readable text through a browser extraction service. This enabled full-page review of the ASA assessment and complete recall-page text, and recovery of the Commission announcements after direct-page capture failures. The extracted text was used for research and page-level review only. It has not been saved as an original HTML/PDF file in the repository, and no SHA-256 has been calculated for the source bytes. The Commission action-plan page's exact wording on timing is: four months to conduct an interim risk assessment covering a six-month period ending 30 November 2026, to ensure implementation of the measures. Do not describe this as a four-month implementation deadline.
+
+The GOV.UK extraction results included publication timestamps and ETag validators for the heater and wireless microphone pages; the ASA ruling extraction returned the full ad descriptions, Temu response, assessment and action. The European Commission pages returned Last-Modified headers dated 8 December 2026 during this retrieval. These are capture metadata, not proof of a formal archived snapshot or source-file integrity.
